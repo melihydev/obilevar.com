@@ -14,6 +14,12 @@ Web Tasarımının Temelleri dersi final projesidir. Arayüz, Grafik Animasyon 1
 - Mobile first tasarım: 390, 768 ve 1440 px
 - Erişilebilirlik, performans ve SEO çalışmaları
 
+## Tasarım
+
+Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Aydınlatma, Hakkımızda ve ana sayfanın dört sahnesi. PSD dosyası boyutu nedeniyle depoda tutulmaz.
+
+![Ana sayfa, akşam sahnesi](tasarim/masaustu/web-anasayfa-durum1-aksam.jpg)
+
 ## Teknolojiler
 
 Henüz seçilmedi, kurulumla birlikte eklenecek.
