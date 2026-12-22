@@ -20,6 +20,7 @@ Hepsi Antigravity CLI (`agy` 1.6.1) içindeki görsel üretme aracıyla yapıld�
 ## Yapay zekâ ile hazırlanan diğer işler
 
 - `web.psd` taslağının yerleşimi, bileşenleri ve metinleri: Claude (Claude Code), Photoshop 2027'de script ile.
+- Logo (`logo.psd`, SVG dosyaları ve denenen üç yön): Claude (Claude Code), Photoshop 2027'de script ile vektör olarak çizildi. Harfler Archivo Black'ten yola çevrildi, görsel üretme aracı kullanılmadı.
 - Öğrencinin sonradan yaptığı değişiklikler: (buraya yazılacak)
 
 ## Fontlar
