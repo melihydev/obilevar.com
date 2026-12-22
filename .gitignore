@@ -1,0 +1,21 @@
+# Bagimliliklar ve derleme ciktilari
+node_modules/
+.next/
+.astro/
+dist/
+out/
+
+# Ortam degiskenleri
+.env
+.env.*
+!.env.example
+
+# Sistem ve kayit dosyalari
+.DS_Store
+*.log
+.vercel/
+
+# Teslim dosyalari (kisisel bilgi icerir)
+teslim/
+*.docx
+*-WEB-FINAL.*
