@@ -39,4 +39,4 @@ cd obilevar.com
 
 ## Yapay zekâ kullanımı
 
-Projenin geliştirilmesinde yapay zekâdan (Claude) yararlanılmaktadır.
+Projenin geliştirilmesinde yapay zekâdan (Claude) yararlanılmaktadır. Yapay zekâ ile üretilen görseller, fontlar ve renkler [KAYNAKLAR.md](KAYNAKLAR.md) dosyasında listelenir.
