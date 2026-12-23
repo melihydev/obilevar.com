@@ -26,7 +26,7 @@ Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Ayd
 
 ### Klima animasyonu
 
-"O bile var" yazısındaki O harfi bir anahtardır. Basınca klimanın kapağı açılır, sıcaklık odaya yayılır ve derece 11'den 23'e çıkar. Çalışan prototip `prototip` klasöründedir; klavyeyle de kullanılır ve `prefers-reduced-motion` ayarına uyar.
+"O bile var" yazısındaki O harfi bir anahtardır. Basınca klimanın kapağı açılır, sıcaklık odaya yayılır ve derece 11'den 23'e çıkar. Derece hem klimanın ekranında hem de duvara vuran ışıkta yazar; rakamlar odanın perspektifiyle hesaplanır (`prototip/derece.js`). Çalışan prototip `prototip` klasöründedir; klavyeyle de kullanılır ve `prefers-reduced-motion` ayarına uyar.
 
 ```bash
 python3 -m http.server 8000

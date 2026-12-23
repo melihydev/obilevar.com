@@ -2,7 +2,8 @@ const giris = document.querySelector('.giris');
 const anahtar = giris.querySelector('.o');
 const metin = giris.querySelector('.metin');
 const soru = giris.querySelector('.soru');
-const derece = giris.querySelector('.derece');
+const duvar = giris.querySelectorAll('.duvar path');
+const ekran = giris.querySelector('.ekran .isik');
 const kc = giris.querySelector('.kar').getContext('2d');
 /* Sıcak hava üçte bir çözünürlükte çizilir: büyütülünce kendiliğinden yumuşar, işlemciyi yormaz. */
 const c = giris.querySelector('.hava').getContext('2d');
@@ -23,14 +24,24 @@ const KLIMA = {
 
 let sahne = 'aksam', acik = false, isi = 11, sayac = 0;
 
+let yazan = null;
+function dereceYaz(d) {
+  if (d === yazan) return;
+  yazan = d;
+  const yol = dereceYolu(d, 768, 243, 78);
+  duvar.forEach(p => p.setAttribute('d', yol));
+  ekran.setAttribute('d', dereceYolu(d, 827, 125, 20));
+}
+dereceYaz(11);
+
 function dereceyeGit(hedef) {
   cancelAnimationFrame(sayac);
-  if (azHareket.matches) { isi = hedef; derece.textContent = `${hedef}°`; return; }
+  if (azHareket.matches) { isi = hedef; dereceYaz(hedef); return; }
   const bas = isi, t0 = performance.now() + (hedef > bas ? 800 : 0), sure = hedef > bas ? 2800 : 900;
   (function adim(t) {
     const o = Math.min(1, Math.max(0, (t - t0) / sure));
     isi = bas + (hedef - bas) * (1 - (1 - o) ** 2);
-    derece.textContent = `${Math.round(isi)}°`;
+    dereceYaz(Math.round(isi));
     if (o < 1) sayac = requestAnimationFrame(adim);
   })(performance.now());
 }
