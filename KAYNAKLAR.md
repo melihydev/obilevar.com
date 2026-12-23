@@ -8,10 +8,12 @@ Hepsi Antigravity CLI (`agy` 1.6.1) içindeki görsel üretme aracıyla yapıld�
 
 | Dosya | İçerik | Kullanıldığı yer |
 |---|---|---|
-| salon-aksam.jpg | Akşam salonu, ana görsel | Ana sayfa, Aydınlatma |
-| salon-sabah.jpg | Aynı oda, sabah (salon-aksam düzenlendi) | Ana sayfa, Aydınlatma |
-| salon-film.jpg | Aynı oda, film gecesi (salon-aksam düzenlendi) | Ana sayfa, Aydınlatma |
-| salon-evdeyokum.jpg | Aynı oda, boş ev (salon-aksam düzenlendi) | Ana sayfa |
+| salon-soguk.jpg | Klima kapalı, buzlu cam, büzülmüş kedi (ilk salon görseli düzenlendi) | Ana sayfa, prototip |
+| salon-aksam.jpg | Klima açık, sıcak oda (salon-soguk düzenlendi) | Ana sayfa, Aydınlatma, prototip |
+| salon-sabah.jpg | Aynı oda, sabah (salon-soguk düzenlendi) | Ana sayfa, Aydınlatma, prototip |
+| salon-film.jpg | Aynı oda, film gecesi (salon-soguk düzenlendi) | Ana sayfa, Aydınlatma, prototip |
+| salon-evdeyokum.jpg | Aynı oda, boş ev (salon-soguk düzenlendi) | Ana sayfa, prototip |
+| ilk-surum/salon-*.jpg | Klimasız ilk salon görselleri | Kullanılmıyor, yeni oda ilk akşam görselinden türetildi |
 | isitma.jpg | Kalorifer ve yün çorap | Ana sayfa |
 | guvenlik.jpg | Akıllı kilitli kapı | Ana sayfa |
 | aydinlatma.jpg | Küre lamba | Ana sayfa, Aydınlatma |
@@ -21,6 +23,7 @@ Hepsi Antigravity CLI (`agy` 1.6.1) içindeki görsel üretme aracıyla yapıld�
 
 - `web.psd` taslağının yerleşimi, bileşenleri ve metinleri: Claude (Claude Code), Photoshop 2027'de script ile.
 - Logo (`logo.psd`, SVG dosyaları ve denenen üç yön): Claude (Claude Code), Photoshop 2027'de script ile vektör olarak çizildi. Harfler Archivo Black'ten yola çevrildi, görsel üretme aracı kullanılmadı.
+- Klima animasyonu prototipi (`prototip/`: HTML, CSS, JavaScript): Claude (Claude Code). "O harfi anahtar olsun, basınca klima animasyonla açılsın" fikri öğrenciye ait.
 - Öğrencinin sonradan yaptığı değişiklikler: (buraya yazılacak)
 
 ## Fontlar

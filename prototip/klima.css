@@ -1,0 +1,93 @@
+@property --isi { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
+
+:root {
+  --lacivert: #0F1B2D; --sari: #FFB938; --krem: #F6F0E4; --acik-gri: #B9C3D0;
+  --kapali: #5B6B82; --panel: #E9E1D1; --tus: #FBF8F1; --led: #C9C1B1;
+  --baslik: "Archivo Black", sans-serif; --govde: "Open Sans", sans-serif;
+  --yay: cubic-bezier(.3, 1.5, .5, 1);
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--lacivert); color: var(--krem); font: 400 18px/28px var(--govde); }
+.ust { height: 88px; padding-inline: max(20px, calc(50vw - 600px)); display: flex; align-items: center; }
+
+.giris { position: relative; height: 760px; overflow: hidden; --isi: 0%; transition: --isi .9s ease-in; }
+.giris[data-klima="acik"] { --isi: 130%; transition: --isi 2.8s cubic-bezier(.35, 0, .3, 1) .75s; }
+
+/* Oda: 1344x756 görselin koordinatları korunur, bölümü her zaman kaplar. */
+.oda { position: absolute; top: 0; right: 0; width: max(100%, 1351px); aspect-ratio: 16 / 9; container-type: inline-size; }
+.oda > img, .oda > canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.kat { opacity: 0; transition: opacity .7s; }
+.kat.acik { opacity: 1; }
+
+/* Sıcaklık klimadan başlayıp odaya dalga gibi yayılır. */
+.sicak {
+  -webkit-mask-image: radial-gradient(circle at 56% 20%, #000 calc(var(--isi) - 28%), transparent var(--isi));
+  mask-image: radial-gradient(circle at 56% 20%, #000 calc(var(--isi) - 28%), transparent var(--isi));
+}
+/* Klimanın kapağı, oda ısınmadan önce tek başına aşağı doğru açılır. */
+.kapak { clip-path: polygon(49.9% 17.6%, 63.4% 20.6%, 63.4% 20.6%, 49.9% 17.6%); transition: clip-path .35s ease-in .2s; }
+[data-klima="acik"] .kapak { clip-path: polygon(49.9% 17.6%, 63.4% 20.6%, 63.2% 24.4%, 49.7% 21.4%); transition: clip-path .6s ease-out .25s; }
+
+.lamba { position: absolute; left: 73.2%; top: 35.3%; width: 30%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; opacity: 0;
+  background: radial-gradient(circle, rgb(255 185 56 / .42), transparent 68%); mix-blend-mode: screen; transition: opacity .8s; }
+[data-klima="acik"] .lamba { opacity: 1; transition-delay: 1.5s; animation: nefes 4.5s ease-in-out 2.4s infinite; }
+@keyframes nefes { 50% { scale: 1.12; } }
+
+.derece { position: absolute; left: 57.2%; top: 39.8%; translate: -50% -50%; font: 400 5cqw/1 var(--baslik); color: var(--acik-gri); font-variant-numeric: tabular-nums; transition: color 1.6s .8s, opacity .4s; }
+[data-klima="acik"] .derece { color: var(--sari); }
+.giris:not([data-sahne="aksam"]) .derece { opacity: 0; }
+
+.ic { position: relative; max-width: 1240px; height: 100%; margin: auto; padding: 78px 20px 0; pointer-events: none; }
+.ic > *, .o { pointer-events: auto; }
+h1 { width: fit-content; font: 400 68px/74px var(--baslik); }
+.cevap { display: flex; align-items: center; gap: 20px; transition: color .5s; white-space: nowrap; }
+.giris[data-klima="acik"] .cevap, .giris:not([data-sahne="aksam"]) .cevap { color: var(--sari); }
+.o-harf { display: none; }
+.giris:not([data-sahne="aksam"]) .o { display: none; }
+.giris:not([data-sahne="aksam"]) .o-harf { display: inline; }
+
+.o { width: 96px; height: 56px; padding: 0; border: 0; border-radius: 28px; background: none; cursor: pointer; flex: none; }
+.o svg { display: block; width: 100%; height: 100%; }
+.yuva { fill: var(--kapali); transition: fill .3s; }
+.dugme { transition: transform .45s var(--yay); }
+.dugme circle { fill: var(--krem); transition: fill .3s; }
+.dugme path { fill: var(--kapali); stroke: var(--kapali); transition: fill .3s, stroke .3s; }
+.o:hover .yuva { fill: #6E7F98; }
+.o:active .dugme { transform: scale(.94); transform-origin: 28px 28px; }
+.o[aria-checked="true"] .yuva { fill: var(--sari); }
+.o[aria-checked="true"] .dugme { transform: translateX(40px); }
+.o[aria-checked="true"] .dugme circle { fill: var(--lacivert); }
+.o[aria-checked="true"] .dugme path { fill: var(--sari); stroke: var(--sari); }
+/* İlk basışa kadar "bana bas" işareti */
+.o:not(.basildi) { animation: cagir 2.4s ease-out infinite; }
+@keyframes cagir { 0% { box-shadow: 0 0 0 0 rgb(255 185 56 / .7); } 60%, 100% { box-shadow: 0 0 0 20px rgb(255 185 56 / 0); } }
+
+.metin { max-width: 400px; min-height: 84px; margin-top: 24px; }
+:focus-visible { outline: 3px solid var(--sari); outline-offset: 4px; }
+
+.panel { position: absolute; left: 20px; bottom: 54px; width: 392px; height: 150px; padding: 8px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; background: var(--panel); border-radius: 14px; box-shadow: 0 6px 0 rgb(6 12 22 / .45); }
+.panel button { position: relative; padding: 0 2px 16px; border: 0; border-radius: 8px; display: flex; align-items: end; justify-content: center; background: var(--tus); color: var(--lacivert); font: 700 13px/18px var(--govde); cursor: pointer; transition: background .25s, transform .1s; }
+.panel button::before { content: ""; position: absolute; top: 22px; width: 15px; height: 5px; border-radius: 2px; background: var(--led); }
+.panel button:active { transform: translateY(2px); }
+.panel button[aria-pressed="true"] { background: var(--sari); }
+.panel button[aria-pressed="true"]::before { background: var(--lacivert); }
+.panel :focus-visible { outline-color: var(--lacivert); outline-offset: -4px; }
+
+@media (max-width: 1100px) {
+  .giris { height: 860px; }
+  .ic { padding-top: 32px; }
+  h1 { font-size: clamp(38px, 11vw, 60px); line-height: 1.12; }
+  .cevap { gap: 12px; }
+  .o { width: 82px; height: 48px; }
+  .metin { margin-top: 16px; }
+  .oda { top: auto; bottom: 0; right: auto; width: 960px; left: max(100% - 960px, 50% - 576px); -webkit-mask-image: linear-gradient(transparent, #000 14%); mask-image: linear-gradient(transparent, #000 14%); }
+  .panel { left: 20px; right: 20px; width: auto; max-width: 392px; height: 116px; bottom: 20px; }
+}
+@media (min-width: 760px) and (max-width: 1100px) { .oda { width: 1200px; left: max(100% - 1200px, 50% - 720px); } .giris { height: 960px; } }
+
+/* Sayfa yüklenirken sahneler birbirine geçmesin. */
+html:not(.hazir) * { transition: none !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before { animation: none !important; transition: none !important; }
+}

@@ -18,9 +18,21 @@ Web Tasarımının Temelleri dersi final projesidir. Arayüz, Grafik Animasyon 1
 
 ## Tasarım
 
-Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Aydınlatma, Hakkımızda ve ana sayfanın dört sahnesi. PSD dosyası boyutu nedeniyle depoda tutulmaz.
+Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Aydınlatma, Hakkımızda ve ana sayfanın beş durumu (klima kapalı, klima açık, Sabah, Film gecesi, Evde yokum). PSD dosyası boyutu nedeniyle depoda tutulmaz.
 
-![Ana sayfa, akşam sahnesi](tasarim/masaustu/web-anasayfa-durum1-aksam.jpg)
+| Klima kapalı | Klima açık |
+|---|---|
+| ![Klima kapalı, oda soğuk](tasarim/masaustu/web-anasayfa-durum1-klima-kapali.jpg) | ![Klima açık, oda sıcak](tasarim/masaustu/web-anasayfa-durum2-klima-acik.jpg) |
+
+### Klima animasyonu
+
+"O bile var" yazısındaki O harfi bir anahtardır. Basınca klimanın kapağı açılır, sıcaklık odaya yayılır ve derece 11'den 23'e çıkar. Çalışan prototip `prototip` klasöründedir; klavyeyle de kullanılır ve `prefers-reduced-motion` ayarına uyar.
+
+```bash
+python3 -m http.server 8000
+```
+
+Sonra tarayıcıda `http://localhost:8000/prototip/` adresini aç.
 
 ### Logo
 
