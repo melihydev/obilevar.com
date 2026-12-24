@@ -19,3 +19,7 @@ out/
 teslim/
 *.docx
 *-WEB-FINAL.*
+
+# Sunucu ayarlari (sifre icerir) ve panelden yuklenen gorseller
+httpdocs/app/config.php
+httpdocs/gorsel/urunler/y-*.webp

@@ -1,0 +1,25 @@
+Options -Indexes
+DirectoryIndex index.php
+AddDefaultCharset UTF-8
+AddType image/webp .webp
+AddType font/woff2 .woff2
+
+RewriteEngine On
+# Uygulama dosyaları ve gizli dosyalar dışarıdan açılmaz.
+RewriteRule ^app(/|$) - [F,L]
+RewriteRule (^|/)\.(?!well-known) - [F,L]
+# Sondaki eğik çizgiyi kaldır (gerçek klasörler hariç).
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+# Dosya değilse isteği index.php karşılar.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(webp|jpg|svg|woff2|css|js)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript image/svg+xml application/json text/plain application/xml
+</IfModule>

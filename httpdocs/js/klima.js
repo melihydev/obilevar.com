@@ -1,3 +1,5 @@
+'use strict';
+{
 const giris = document.querySelector('.giris');
 const anahtar = giris.querySelector('.o');
 const metin = giris.querySelector('.metin');
@@ -11,16 +13,12 @@ c.scale(1 / 3, 1 / 3);
 const temizle = () => { c.clearRect(0, 0, 1344, 756); kc.clearRect(0, 0, 1344, 756); };
 const azHareket = matchMedia('(prefers-reduced-motion: reduce)');
 
-const SAHNE = {
-  aksam: { soru: 'Sen gelmeden<br>ısınan ev?' },
-  sabah: { soru: 'Perdeyi açan<br>alarm?', metin: 'Perdeler yavaşça açılır, oda gün ışığıyla uyanır.' },
-  film: { soru: 'Filmle kısılan<br>ışık?', metin: 'Perde kapanır, lamba kısılır. Kumandayı aramak sana kalır.' },
-  evdeyokum: { soru: 'Kapı açık mı<br>kaldı?', metin: 'Işıklar söner, kapı kilitlenir, sensörler nöbete geçer.' },
-};
-const KLIMA = {
-  kapali: 'Dışarısı buz gibi. O harfine bas, sen yoldayken klima açılsın.',
-  acik: 'Klima açıldı, salon 23 derece oldu. Kedi çoktan fark etti.',
-};
+const { kapali, acik: acikMetin, sahne: SAHNE } = JSON.parse(giris.dataset.metin);
+const KLIMA = { kapali, acik: acikMetin };
+
+/* Açılışta görünmeyen sahneler, sayfa yüklendikten sonra iner. */
+const gorselleriIndir = () => giris.querySelectorAll('img[data-src]').forEach(g => { g.src = g.dataset.src; g.removeAttribute('data-src'); });
+if (document.readyState === 'complete') gorselleriIndir(); else addEventListener('load', gorselleriIndir);
 
 let sahne = 'aksam', acik = false, isi = 11, sayac = 0;
 
@@ -58,7 +56,7 @@ function sahneSec(ad) {
   sahne = ad;
   if (ad !== 'aksam') klima(false);
   giris.dataset.sahne = ad;
-  soru.innerHTML = SAHNE[ad].soru;
+  soru.replaceChildren(SAHNE[ad].soru[0], document.createElement('br'), SAHNE[ad].soru[1]);
   metin.textContent = SAHNE[ad].metin ?? KLIMA[giris.dataset.klima];
   giris.querySelectorAll('.kat').forEach(k => k.classList.toggle('acik', k.dataset.kat === (ad === 'aksam' ? 'soguk' : ad)));
   giris.querySelectorAll('[data-sec]').forEach(b => b.setAttribute('aria-pressed', b.dataset.sec === ad));
@@ -111,3 +109,4 @@ new IntersectionObserver(([g]) => { const once = gorunur; gorunur = g.isIntersec
 azHareket.addEventListener('change', () => { if (!azHareket.matches) basla(); });
 basla();
 requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add('hazir')));
+}

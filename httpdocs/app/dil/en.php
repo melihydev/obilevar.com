@@ -1,0 +1,93 @@
+<?php
+return [
+    'menu' => ['ana' => 'Home', 'urunler' => 'Products', 'simulasyon' => 'Simulation', 'aydinlatma' => 'Lighting', 'hakkimizda' => 'About', 'iletisim' => 'Contact', 'gizlilik' => 'Privacy'],
+    'genel' => [
+        'atla' => 'Skip to content', 'menu' => 'Menu', 'ana_menu' => 'Main menu', 'dil' => 'Language', 'logo' => 'obilevar home',
+        'slogan' => 'A smart home system that runs light, heat and security from one app.',
+        'sss' => 'Common questions', 'alt_menu' => 'Footer menu', 'not' => 'obilevar is a student project. The brand and products are fictional.', 'yaz' => 'Write to us',
+    ],
+    'meta' => [
+        'ana' => ['obilevar: the smart home that has even that', 'Light, heat and security in one app. Try the room: press the O and the heating starts before you get home.'],
+        'urunler' => ['Smart home products: obilevar', 'Lamps, switches, sockets, thermostats, locks, cameras, sensors and speakers that all meet in one app.'],
+        'simulasyon' => ['Simulation: obilevar', 'The obilevar home simulation.'],
+        'aydinlatma' => ['Smart lighting: obilevar', 'Lamps that come on at sunset and go off when you fall asleep. Slide the light and try it yourself.'],
+        'hakkimizda' => ['About: obilevar', 'Why obilevar exists, what happens when the internet drops and whether it suits a rented home.'],
+        'iletisim' => ['Contact: obilevar', 'Tell us about your home and we will work out the right smart setup together.'],
+        'gizlilik' => ['Privacy: obilevar', 'Where the details you type in the contact form are kept and how to have them deleted.'],
+        '404' => ['Page not found: obilevar', 'We could not find the page you were looking for.'],
+    ],
+    'ana' => [
+        'demo' => 'Room demo', 'klima' => 'Air conditioner', 'sahneler' => 'Scenes', 'cevap' => 'Even that.', 'o' => '', 'nasil' => 'How it works',
+        'sahne' => [
+            'aksam' => ['ad' => 'Evening', 'soru' => ['Warm before', 'you get in?']],
+            'sabah' => ['ad' => 'Morning', 'soru' => ['Curtains that', 'wake you up?'], 'metin' => 'The curtains open slowly and the room wakes up with daylight.'],
+            'film' => ['ad' => 'Movie night', 'soru' => ['Lights that', 'dim for films?'], 'metin' => 'Curtains close, the lamp dims. Finding the remote is still your job.'],
+            'evdeyokum' => ['ad' => 'Away', 'soru' => ['Did I leave', 'it unlocked?'], 'metin' => 'Lights go off, the door locks and the sensors take over.'],
+        ],
+        'kapali' => 'It is freezing outside. Press the switch and the heating starts while you are on your way.',
+        'acik' => 'Heating is on and the living room is at 23 degrees. The cat noticed first.',
+        'sor' => 'Go on, ask.',
+        'isitma' => ['Warm before I arrive?', 'Even that.', 'It knows you are on your way, so the room is ready when you open the door.', 'Feet in wool socks resting on a radiator by a snowy window'],
+        'guvenlik' => ['What if I forget my keys?', 'Even that.', 'Open the door from your phone and it locks itself behind you.', 'A dark door with a smart lock, slightly open'],
+        'isik' => ['Did I turn the light off?', 'You did. Even that.', 'When you leave, whatever is still on goes off.', 'See lighting'],
+        'kurulum' => 'Fit, connect, live.',
+        'adim' => [
+            ['Fit', 'Swap the lamp, valve and lock for the old ones. No broken walls.'],
+            ['Connect', 'Open the app and the devices introduce themselves. You just name the room.'],
+            ['Live', 'Set your morning, your movie and your way out once. The house remembers the rest.'],
+        ],
+        'cagri' => [['Your home is ready.', 'Are you?'], 'Tell us about your home and we will plan the right setup together.'],
+    ],
+    'urunler' => [
+        'baslik' => ['Whatever you need,', 'even that.'], 'metin' => 'From lamps to door locks, everything meets in the same app. Pick one, the rest can follow.',
+        'tur' => 'Product type', 'hepsi' => 'All', 'sor' => 'Ask about this', 'durum' => 'Showing %d products', 'bos' => 'There are no products to show right now.',
+    ],
+    'simulasyon' => ['baslik' => 'Simulation', 'metin' => 'This page is being prepared.'],
+    'aydinlatma' => [
+        'baslik' => ['Light that moves', 'before you do.'], 'metin' => 'On at sunset, off when you fall asleep. In between it does whatever you like.', 'dene' => 'Try the light',
+        'lamba' => 'Living room lamp', 'gorsel' => 'Living room in the evening: a lamp, a sofa and snow in the window',
+        'aciklama' => 'Slide to dim the light. Save the setting you like and it comes back by itself the next evening.',
+        'kaydet' => 'Save setting', 'sifirla' => 'Reset', 'kaydedildi' => 'Saved. It will look like this next time you visit.', 'sifirlandi' => 'Back to the original setting.',
+        'gun' => 'A day at home',
+        'saat' => [
+            ['sabah', '07:00', 'The curtain opens and daylight fills the room. The lamp rests.', 'Living room filled with daylight'],
+            ['aksam', '19:30', 'As it gets dark, the lamp glows in a warm tone.', 'Living room in the evening with the lamp on'],
+            ['film', '22:00', 'The film is on and the light is down. Your tea is within reach.', 'Living room with dimmed light and closed curtains'],
+        ],
+        'cagri' => [['The lights are yours.'], 'How many rooms, and which lamps do you like? Write and we will talk.'],
+    ],
+    'hakkimizda' => [
+        'baslik' => ['People make', 'a home smart.'], 'gorsel' => 'Three generations of a family laughing over tea in an evening kitchen', 'alt' => 'First there were questions.',
+        'p' => [
+            'Did I turn off the stove? Is the door locked? Will it be warm before the kids get home? Every home asked the same things. We decided to keep the answer short: even that.',
+            'obilevar is designed to make you forget the technology, not to show it off. Grandmother and grandchild press the same switch and the same light comes on. Nobody has to read a manual.',
+        ],
+        'sss' => ['Good', 'questions'],
+        'soru' => [
+            ['What if the internet goes down?', 'The switches on the wall work as always. Only control from outside the house waits until the connection is back.'],
+            ['I rent. Does it suit me?', 'Yes. Most products replace an existing part. When you move, take them out and put the old part back.'],
+            ['Can everyone at home use it?', 'Yes. Anyone without a phone uses the wall switch, and you can give guests short-term access.'],
+            ['Do my old lamps become waste?', 'No. Changing the bulb or the socket is enough, and the lamp stays where it is.'],
+        ],
+        'cagri' => [['The tea is on.'], 'Send us your question and we will answer it together.'],
+    ],
+    'iletisim' => [
+        'baslik' => ['Tell us about', 'your home.'], 'metin' => 'How many rooms? What do you forget most often? A few sentences will do.', 'eposta_ya' => 'Prefer email?',
+        'ad' => 'Your name', 'eposta' => 'Your email', 'konu' => 'Subject', 'konu_ipucu' => 'Optional', 'mesaj' => 'Your message', 'gonder' => 'Send', 'bos_birak' => 'Leave this field empty',
+        'gizlilik' => 'We only use what you write to reply to you.', 'gizlilik_link' => 'Details',
+        'hata_ad' => 'Please enter your name.', 'hata_eposta' => 'Enter your email like name@example.com.', 'hata_mesaj' => 'Your message needs at least 10 characters.', 'hata_konu' => 'The subject can be up to 120 characters.',
+        'hata_ozet' => 'The form was not sent. Please fix the marked fields.', 'hata_sinir' => 'Too many messages in a short time. Try again in an hour or send an email.', 'hata_sistem' => 'We could not save your message right now. Your text is still here; you can also email us: ' . EPOSTA,
+        'tamam' => 'We got your message.', 'tamam_metin' => 'We will reply to the email address you gave as soon as we can.', 'yeni' => 'Write another message',
+    ],
+    'gizlilik' => [
+        'baslik' => 'Privacy',
+        'bolum' => [
+            ['What do we store?', 'The name, email address, subject and message you type in the contact form. To stop repeated spam we also keep an unreadable digest of your IP address for one day.'],
+            ['What for?', 'Only to reply to you. We send no adverts and never sell your details.'],
+            ['Where is it kept?', 'In the site\'s own database. When a message arrives, a copy is emailed to ' . EPOSTA . '.'],
+            ['Any cookies?', 'Visitor pages use no cookies and no tracking code. The light setting you save on the lighting page stays in your own browser.'],
+            ['How do I have it deleted?', 'Write to ' . EPOSTA . ' and we will delete your message.'],
+        ],
+    ],
+    '404' => ['baslik' => ['The page you want?', 'Not that one.'], 'metin' => 'The address may be mistyped or the page may have moved. The cat has not seen it either.', 'don' => 'Back to home'],
+];

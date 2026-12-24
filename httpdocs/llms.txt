@@ -1,0 +1,19 @@
+# obilevar
+
+> obilevar ("o bile var" diye okunur), ışığı, ısıyı ve güvenliği tek uygulamadan yöneten hayali bir akıllı ev sisteminin tanıtım sitesidir. Öğrenci projesidir; marka ve ürünler gerçek değildir, satış yapılmaz.
+
+## Sayfalar
+
+- [Ana Sayfa](https://obilevar.com/): Dört sahneli oda demosu
+- [Ürünler](https://obilevar.com/urunler): Lamba, anahtar, priz, termostat, kilit, kamera, sensör ve hoparlörler
+- [Aydınlatma](https://obilevar.com/aydinlatma): Kısılabilen lamba demosu ve evde bir gün
+- [Hakkımızda](https://obilevar.com/hakkimizda): Hikâye ve sık sorulan sorular
+- [İletişim](https://obilevar.com/iletisim): İletişim formu, info@obilevar.com
+
+## English
+
+- [Home](https://obilevar.com/en)
+- [Products](https://obilevar.com/en/products)
+- [Lighting](https://obilevar.com/en/lighting)
+- [About](https://obilevar.com/en/about)
+- [Contact](https://obilevar.com/en/contact)

@@ -1,0 +1,93 @@
+<?php
+return [
+    'menu' => ['ana' => 'Ana Sayfa', 'urunler' => 'Ürünler', 'simulasyon' => 'Simülasyon', 'aydinlatma' => 'Aydınlatma', 'hakkimizda' => 'Hakkımızda', 'iletisim' => 'İletişim', 'gizlilik' => 'Gizlilik'],
+    'genel' => [
+        'atla' => 'İçeriğe geç', 'menu' => 'Menü', 'ana_menu' => 'Ana menü', 'dil' => 'Dil', 'logo' => 'obilevar ana sayfa',
+        'slogan' => 'Işığı, ısıyı ve güvenliği tek uygulamadan yöneten akıllı ev sistemi.',
+        'sss' => 'Sık sorulanlar', 'alt_menu' => 'Alt menü', 'not' => 'obilevar bir öğrenci projesidir. Marka ve ürünler hayalidir.', 'yaz' => 'Bize yaz',
+    ],
+    'meta' => [
+        'ana' => ['obilevar: O bile var diyen akıllı ev', 'Işık, ısı ve güvenlik tek uygulamada. Odayı dene: O harfine bas, sen gelmeden klima açılsın.'],
+        'urunler' => ['Akıllı ev ürünleri: obilevar', 'Lamba, anahtar, priz, termostat, kilit, kamera, sensör ve hoparlör. Hepsi aynı uygulamada buluşur.'],
+        'simulasyon' => ['Simülasyon: obilevar', 'obilevar ev simülasyonu.'],
+        'aydinlatma' => ['Akıllı aydınlatma: obilevar', 'Gün batınca yanan, sen uyuyunca sönen lambalar. Işığı kaydırıp kendin dene.'],
+        'hakkimizda' => ['Hakkımızda: obilevar', 'obilevar neden var, internet kesilirse ne olur, kiracıya uyar mı? Aklına takılanların cevabı.'],
+        'iletisim' => ['İletişim: obilevar', 'Evini anlat, sana uyan akıllı ev kurulumunu birlikte çıkaralım.'],
+        'gizlilik' => ['Gizlilik: obilevar', 'İletişim formuna yazdığın bilgilerin nerede durduğu ve nasıl sildirileceği.'],
+        '404' => ['Bu sayfa yok: obilevar', 'Aradığın sayfa bulunamadı.'],
+    ],
+    'ana' => [
+        'demo' => 'Oda demosu', 'klima' => 'Klima', 'sahneler' => 'Sahneler', 'cevap' => 'bile var.', 'o' => 'O', 'nasil' => 'Nasıl çalışır?',
+        'sahne' => [
+            'aksam' => ['ad' => 'Akşam', 'soru' => ['Sen gelmeden', 'ısınan ev?']],
+            'sabah' => ['ad' => 'Sabah', 'soru' => ['Perdeyi açan', 'alarm?'], 'metin' => 'Perdeler yavaşça açılır, oda gün ışığıyla uyanır.'],
+            'film' => ['ad' => 'Film gecesi', 'soru' => ['Filmle kısılan', 'ışık?'], 'metin' => 'Perde kapanır, lamba kısılır. Kumandayı aramak sana kalır.'],
+            'evdeyokum' => ['ad' => 'Evde yokum', 'soru' => ['Kapı açık mı', 'kaldı?'], 'metin' => 'Işıklar söner, kapı kilitlenir, sensörler nöbete geçer.'],
+        ],
+        'kapali' => 'Dışarısı buz gibi. O harfine bas, sen yoldayken klima açılsın.',
+        'acik' => 'Klima açıldı, salon 23 derece oldu. Kedi çoktan fark etti.',
+        'sor' => 'Sor bakalım.',
+        'isitma' => ['Eve varmadan ısınsa?', 'O bile var.', 'Yola çıktığını anlar, sen kapıyı açtığında oda hazır olur.', 'Karlı pencerenin önünde kalorifere uzanmış yün çoraplı ayaklar'],
+        'guvenlik' => ['Anahtarı unutsam?', 'O bile var.', 'Kapıyı telefonundan açar, arkandan kendisi kilitler.', 'Akıllı kilitli, aralık duran koyu renk kapı'],
+        'isik' => ['Işığı kapattım mı?', 'Kapattın. O bile var.', 'Evden çıkınca açık kalan ne varsa söner.', 'Aydınlatmayı gör'],
+        'kurulum' => 'Tak, bağla, yaşa.',
+        'adim' => [
+            ['Tak', 'Lambayı, vanayı ve kilidi eskisinin yerine tak. Duvar kırmak yok.'],
+            ['Bağla', 'Uygulamayı aç, cihazlar kendini tanıtsın. Sen sadece odanın adını yaz.'],
+            ['Yaşa', 'Sabahı, filmi, evden çıkışı bir kez ayarla. Gerisini ev hatırlar.'],
+        ],
+        'cagri' => [['Evin hazır.', 'Ya sen?'], 'Evini anlat, sana uyan kurulumu birlikte çıkaralım.'],
+    ],
+    'urunler' => [
+        'baslik' => ['Evde ne varsa,', 'o bile var.'], 'metin' => 'Lambadan kapı kilidine, hepsi aynı uygulamada buluşur. Birini seç, gerisi sonra gelir.',
+        'tur' => 'Ürün türü', 'hepsi' => 'Hepsi', 'sor' => 'Bunu sor', 'durum' => '%d ürün gösteriliyor', 'bos' => 'Şu an gösterilecek ürün yok.',
+    ],
+    'simulasyon' => ['baslik' => 'Simülasyon', 'metin' => 'Bu sayfa hazırlanıyor.'],
+    'aydinlatma' => [
+        'baslik' => ['Işık senden', 'önce davransın.'], 'metin' => 'Gün batınca yanar, sen uyuyunca söner. Arada ne istersen onu yapar.', 'dene' => 'Işığı dene',
+        'lamba' => 'Salon lambası', 'gorsel' => 'Akşam ışığında salon: lamba, kanepe ve pencerede kar',
+        'aciklama' => 'Parmağını kaydır, ışık kısılsın. Beğendiğin ayarı kaydet, ertesi akşam kendiliğinden gelsin.',
+        'kaydet' => 'Ayarı kaydet', 'sifirla' => 'Sıfırla', 'kaydedildi' => 'Kaydedildi. Bir dahaki gelişinde böyle açılacak.', 'sifirlandi' => 'Ayar ilk hâline döndü.',
+        'gun' => 'Evde bir gün',
+        'saat' => [
+            ['sabah', '07.00', 'Perde aralanır, oda gün ışığıyla dolar. Lamba dinlenir.', 'Gün ışığıyla dolan salon'],
+            ['aksam', '19.30', 'Hava kararınca lamba sıcak tonda yanar.', 'Lambası yanan akşam salonu'],
+            ['film', '22.00', 'Filmi açtın, ışık kısıldı. Çayın yerinde.', 'Işığı kısılmış, perdesi kapalı salon'],
+        ],
+        'cagri' => [['Işıklar sende.'], 'Kaç odan var, hangi lambaları seviyorsun? Yaz, konuşalım.'],
+    ],
+    'hakkimizda' => [
+        'baslik' => ['Evi akıllı yapan,', 'içindekiler.'], 'gorsel' => 'Akşam mutfağında çay içip gülen üç kuşaktan bir aile', 'alt' => 'Önce sorular vardı.',
+        'p' => [
+            'Ocağı kapattım mı? Kapı kilitli mi? Çocuklar gelmeden ev ısınır mı? Her evde aynı sorular dönüyordu. Biz de cevabı kısa tutmaya karar verdik: o bile var.',
+            'obilevar, teknolojiyi göstermek için değil unutturmak için tasarlandı. Büyükanne de torun da aynı anahtara basar, aynı ışık yanar. Kullanma kılavuzu okumak zorunda kalan olmaz.',
+        ],
+        'sss' => ['Aklına', 'takılanlar'],
+        'soru' => [
+            ['İnternet kesilirse ne olur?', 'Duvardaki anahtarlar her zamanki gibi çalışır. Yalnızca evin dışından kontrol, internet gelene kadar bekler.'],
+            ['Kiracıyım, bana uyar mı?', 'Uyar. Çoğu ürün eskisinin yerine takılır. Taşınırken söküp eski parçayı geri takarsın.'],
+            ['Evdeki herkes kullanabilir mi?', 'Evet. Telefonu olmayan duvardaki anahtarı kullanır, misafire de kısa süreli izin verebilirsin.'],
+            ['Eski lambalarım çöp mü olur?', 'Olmaz. Ampulünü ya da prizini değiştirmen yeter, lamba yerinde kalır.'],
+        ],
+        'cagri' => [['Çay koyduk.'], 'Aklındaki soruyu yaz, birlikte cevaplayalım.'],
+    ],
+    'iletisim' => [
+        'baslik' => ['Evini anlat,', 'konuşalım.'], 'metin' => 'Kaç odan var, en çok neyi unutuyorsun? Birkaç cümle yeter.', 'eposta_ya' => 'E-posta yazmak istersen:',
+        'ad' => 'Adın', 'eposta' => 'E-posta adresin', 'konu' => 'Konu', 'konu_ipucu' => 'İsteğe bağlı', 'mesaj' => 'Mesajın', 'gonder' => 'Gönder', 'bos_birak' => 'Bu alanı boş bırak',
+        'gizlilik' => 'Yazdıkların yalnızca sana cevap vermek için kullanılır.', 'gizlilik_link' => 'Ayrıntılar',
+        'hata_ad' => 'Adını yazar mısın?', 'hata_eposta' => 'E-posta adresini ad@ornek.com biçiminde yaz.', 'hata_mesaj' => 'Mesajın en az 10 karakter olsun.', 'hata_konu' => 'Konu en çok 120 karakter olabilir.',
+        'hata_ozet' => 'Form gönderilmedi. İşaretli alanları düzelt.', 'hata_sinir' => 'Kısa sürede çok mesaj geldi. Bir saat sonra yeniden dene ya da e-posta yaz.', 'hata_sistem' => 'Mesaj şu an kaydedilemedi. Yazdıkların duruyor; bize e-posta da gönderebilirsin: ' . EPOSTA,
+        'tamam' => 'Mesajın bize ulaştı.', 'tamam_metin' => 'En kısa sürede yazdığın e-posta adresinden döneceğiz.', 'yeni' => 'Yeni mesaj yaz',
+    ],
+    'gizlilik' => [
+        'baslik' => 'Gizlilik',
+        'bolum' => [
+            ['Neyi kaydediyoruz?', 'İletişim formuna yazdığın ad, e-posta adresi, konu ve mesajı. Art arda gönderilen istenmeyen mesajları durdurmak için IP adresinin geri okunamayan bir özetini de bir gün tutuyoruz.'],
+            ['Ne için?', 'Yalnızca sana cevap vermek için. Reklam göndermiyoruz, bilgilerini satmıyoruz.'],
+            ['Nerede duruyor?', 'Sitenin kendi veritabanında. Mesaj geldiğinde bir kopyası ' . EPOSTA . ' adresine e-posta olarak düşer.'],
+            ['Çerez var mı?', 'Ziyaretçi sayfalarında çerez ve izleme kodu yok. Aydınlatma sayfasında kaydettiğin ışık ayarı yalnızca kendi tarayıcında durur.'],
+            ['Nasıl sildiririm?', EPOSTA . ' adresine yaz, mesajını silelim.'],
+        ],
+    ],
+    '404' => ['baslik' => ['Aradığın sayfa?', 'Bak o yok.'], 'metin' => 'Adres yanlış yazılmış ya da sayfa taşınmış olabilir. Kedi de görmemiş.', 'don' => 'Ana sayfaya dön'],
+];
