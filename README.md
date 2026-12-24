@@ -6,9 +6,9 @@
 
 Web Tasarımının Temelleri dersi final projesidir. Arayüz, Grafik Animasyon 1 dersinde Photoshop ile tasarlanır ve burada koda aktarılır.
 
-> Durum: Proje başlangıç aşamasında, henüz yayında değil.
+> Durum: Site kodu hazır, henüz yayında değil. Simülasyon sayfasının içeriği hazırlanıyor.
 
-## Planlanan kapsam
+## Kapsam
 
 - Ana sayfa ve dört sahneli oda demosu (Akşam, Sabah, Film gecesi, Evde yokum)
 - Ürünler: 8 türde 60 hayali ürün, türe göre süzme
@@ -29,17 +29,11 @@ Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Ür
 
 ### Klima animasyonu
 
-"O bile var" yazısındaki O harfi bir anahtardır. Basınca klimanın kapağı açılır, sıcaklık odaya yayılır ve derece 11'den 23'e çıkar. Derece hem klimanın ekranında hem de duvara vuran ışıkta yazar; rakamlar odanın perspektifiyle hesaplanır (`prototip/derece.js`). Çalışan prototip `prototip` klasöründedir; klavyeyle de kullanılır ve `prefers-reduced-motion` ayarına uyar.
-
-```bash
-python3 -m http.server 8000
-```
-
-Sonra tarayıcıda `http://localhost:8000/prototip/` adresini aç.
+"O bile var" yazısındaki O harfi bir anahtardır. Basınca klimanın kapağı açılır, sıcaklık odaya yayılır ve derece 11'den 23'e çıkar. Derece hem klimanın ekranında hem de duvara vuran ışıkta yazar; rakamlar odanın perspektifiyle hesaplanır (`httpdocs/js/derece.js`). Klavyeyle de kullanılır ve `prefers-reduced-motion` ayarına uyar.
 
 ### Ürünler
 
-Ürünler `veri/urunler.json` dosyasında Türkçe ve İngilizce tutulur, sayfa bu dosyadan çizilir. Çalışan prototip: `prototip/urunler.html`. PSD'de ilk iki tür çizildi, diğer türler aynı kart bileşeniyle devam eder.
+Ürünler Türkçe ve İngilizce olarak veritabanında durur, yönetim panelinden eklenip kaldırılır. İlk ürünler `httpdocs/app/veri/urunler.json` dosyasından yüklenir. PSD'de ilk iki tür çizildi, diğer türler aynı kart bileşeniyle devam eder.
 
 ![Ürünler sayfası](tasarim/masaustu/web-icsayfa3.jpg)
 
@@ -51,7 +45,18 @@ Sonra tarayıcıda `http://localhost:8000/prototip/` adresini aç.
 
 ## Teknolojiler
 
-Henüz seçilmedi, kurulumla birlikte eklenecek.
+- PHP 8 (çerçeve yok) ve MySQL / MariaDB
+- HTML, CSS, JavaScript (kütüphane ve derleme adımı yok)
+- Kendi sunucusundan verilen Archivo Black ve Open Sans fontları
+- Apache / LiteSpeed `.htaccess` yönlendirmesi
+
+| Yer | İçerik |
+|---|---|
+| `httpdocs/css/stil.css` | Renk, yazı ve ölçü değişkenleri, butonlar, ortak bileşenler |
+| `httpdocs/app/parca` | Üst menü, alt bilgi, çağrı bölümü, ürün kartı |
+| `httpdocs/app/sayfa` | Sayfa şablonları |
+| `httpdocs/app/dil` | Türkçe ve İngilizce metinler |
+| `httpdocs/app/yonetim` | Yönetim paneli |
 
 ## Canlı site
 
@@ -64,7 +69,13 @@ git clone https://github.com/melihydev/obilevar.com.git
 cd obilevar.com
 ```
 
-Çalıştırma adımları teknoloji seçilince eklenecek.
+Sayfaları görmek için yalnızca PHP yeter:
+
+```bash
+php -S localhost:8000 -t httpdocs httpdocs/index.php
+```
+
+İletişim formu ve yönetim paneli için veritabanı gerekir. Adımlar: [docs/YUKLEME.md](docs/YUKLEME.md)
 
 ## Yapay zekâ kullanımı
 

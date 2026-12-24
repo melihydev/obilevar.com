@@ -27,15 +27,16 @@ Beş salon görselindeki kedi, öğrencinin kendi kedisidir. Öğrencinin çekti
 
 - `web.psd` taslağının yerleşimi, bileşenleri ve metinleri: Claude (Claude Code), Photoshop 2027'de script ile.
 - Logo (`logo.psd`, SVG dosyaları ve denenen üç yön): Claude (Claude Code), Photoshop 2027'de script ile vektör olarak çizildi. Harfler Archivo Black'ten yola çevrildi, görsel üretme aracı kullanılmadı.
-- Klima animasyonu prototipi (`prototip/`: HTML, CSS, JavaScript): Claude (Claude Code). "O harfi anahtar olsun, basınca klima animasyonla açılsın" fikri öğrenciye ait.
+- Klima animasyonu (HTML, CSS, JavaScript): Claude (Claude Code). "O harfi anahtar olsun, basınca klima animasyonla açılsın" fikri öğrenciye ait.
 - Klimanın dijital ekranı ve duvara yansıyan derece: Claude (Claude Code), kodla ve Photoshop'ta vektör olarak çizildi. "Derece klimada yazsın, duvara da duvarın açısıyla hologram gibi yansısın" fikri öğrenciye ait.
 - Ürünler sayfası (PSD ve prototip), ürün adları, açıklamaları ve İngilizce çevirileri: Claude (Claude Code). "Her türden 6 ile 12 arasında, sayısı değişen ürün olsun" fikri öğrenciye ait.
+- Site kodu, yönetim paneli, Türkçe ve İngilizce sayfa metinleri: Claude (Claude Code). Yönetim paneli ve Simülasyon sayfası fikri öğrenciye ait.
 - Öğrencinin sonradan yaptığı değişiklikler: (buraya yazılacak)
 
 ## Fontlar
 
-- Archivo Black: Google Fonts
-- Open Sans: Google Fonts
+- Archivo Black: Google Fonts, SIL Open Font License
+- Open Sans: Google Fonts, SIL Open Font License
 
 ## Renkler
 
