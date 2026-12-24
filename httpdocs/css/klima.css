@@ -87,3 +87,6 @@
 /* Sayfa yüklenirken sahneler birbirine geçmesin. */
 html:not(.hazir) * { transition: none !important; }
 
+/* Telefonda oda ve sahne tuşları ilk ekrana (390 x 844) sığar */
+@media (max-width: 480px) { .giris { height: 772px; } .oda { width: 800px; left: max(100% - 800px, 50% - 480px); }
+  .panel { height: 88px; bottom: 12px; } .panel button { padding-bottom: 8px; } .panel button::before { top: 12px; } }
