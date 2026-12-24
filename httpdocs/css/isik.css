@@ -1,0 +1,77 @@
+/* Işık simülasyonu: oda tam genişlikte, ayar paneli odanın zeminine biner. */
+.isik { padding-top: 0; scroll-margin-top: 24px; }
+.isik-baslik { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 48px; margin-bottom: 40px; }
+.isik-baslik h2 span { display: block; color: var(--kahve); }
+.isik-baslik p { max-width: 400px; color: var(--gri); }
+.isik-oda { position: relative; aspect-ratio: 2.4; max-height: 1000px; width: 100%; overflow: hidden; background: #0B0C0F; }
+.isik-oda img, .isik-oda canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.isik-oda canvas { opacity: 0; transition: opacity .5s; }
+.isik.canli .isik-oda canvas { opacity: 1; }
+.isik-oda canvas.elde { cursor: pointer; }
+.isik-sar { position: relative; margin-top: -96px; }
+.isik:not(.canli) .isik-sar { display: none; }
+
+.isik-panel { display: grid; grid-template-columns: 1fr 232px 1fr; gap: 0 56px; align-items: center; padding: 24px 40px; background: var(--panel); border-radius: 14px; box-shadow: 0 6px 0 rgb(6 12 22 / .28); }
+.lamba-ayar { grid-row: 1; --renk: var(--sari); --dolu: 100%; }
+.lamba-ayar.sol { grid-column: 1; } .lamba-ayar.sag { grid-column: 3; } .cember { grid-column: 2; grid-row: 1; }
+.lamba-ust { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.renk-adi { display: flex; align-items: center; gap: 10px; margin: 4px 0 16px; color: var(--gri); font-weight: 600; }
+.renk-adi i { flex: none; width: 20px; height: 20px; border-radius: 50%; background: var(--renk); box-shadow: inset 0 0 0 1px rgb(15 27 45 / .35); }
+.lamba-ayar label { display: flex; justify-content: space-between; font: 600 16px/24px var(--govde); }
+.lamba-ayar output { font-weight: 700; }
+.lamba-ayar.kapali :is(label, input) { opacity: .45; }
+.isik input[type="range"] { --dolu: inherit; }
+.isik input[type="range"]::-webkit-slider-runnable-track { height: 12px; border-radius: 6px; background: linear-gradient(90deg, var(--lacivert), var(--renk) var(--dolu), var(--led) var(--dolu)); }
+.isik input[type="range"]::-moz-range-track { height: 12px; border-radius: 6px; background: linear-gradient(90deg, var(--lacivert), var(--renk) var(--dolu), var(--led) var(--dolu)); }
+.isik input[type="range"]::-webkit-slider-thumb { width: 36px; height: 36px; margin-top: -12px; border: 4px solid var(--tus); box-shadow: 0 2px 6px rgb(6 12 22 / .4); }
+.isik input[type="range"]::-moz-range-thumb { box-sizing: border-box; width: 36px; height: 36px; border: 4px solid var(--tus); box-shadow: 0 2px 6px rgb(6 12 22 / .4); }
+
+/* Şalter: logodaki O */
+.salter { flex: none; width: 76px; height: 44px; padding: 0; border: 0; border-radius: 22px; background: none; cursor: pointer; }
+.salter svg { display: block; width: 100%; height: 100%; }
+.salter .yuva { fill: var(--kapali); transition: fill .3s; }
+.salter .dugme { transition: transform .45s var(--yay); }
+.salter circle { fill: var(--krem); transition: fill .3s; }
+.salter path { fill: var(--kapali); stroke: var(--kapali); transition: fill .3s, stroke .3s; }
+.salter[aria-checked="true"] .yuva { fill: var(--sari); }
+.salter[aria-checked="true"] .dugme { transform: translateX(40px); }
+.salter[aria-checked="true"] circle { fill: var(--lacivert); }
+.salter[aria-checked="true"] path { fill: var(--sari); stroke: var(--sari); }
+
+/* Renk çemberi: açı renk, merkezden uzaklık canlılık. İki lambanın topuzu aynı çemberde. */
+.cember { position: relative; width: 232px; aspect-ratio: 1; border-radius: 50%; touch-action: none; cursor: crosshair; -webkit-user-select: none; user-select: none;
+  background: radial-gradient(closest-side, #fff 4%, rgb(255 255 255 / .82) 24%, rgb(255 255 255 / .38) 58%, transparent 92%), conic-gradient(#f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00); box-shadow: 0 0 0 5px var(--tus), 0 4px 0 5px rgb(6 12 22 / .16); }
+.topuz { position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px; border: 3px solid var(--beyaz); border-radius: 50%; background: var(--renk, #fff); box-shadow: 0 0 0 2px var(--lacivert), 0 3px 8px rgb(6 12 22 / .5); cursor: grab; }
+.topuz svg { display: block; width: 100%; height: 100%; fill: none; stroke: var(--lacivert); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.topuz.koyu-renk svg { stroke: var(--beyaz); }
+.topuz.tutulan { z-index: 1; cursor: grabbing; }
+.topuz.sonuk { opacity: .5; }
+
+.isik-alt { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 16px; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--led); }
+.sahneler { display: flex; flex-wrap: wrap; gap: 8px; }
+.isik-alt button { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 16px 0 12px; border: 2px solid transparent; border-radius: var(--kose); background: var(--tus); color: var(--lacivert); font: 700 15px/20px var(--govde); cursor: pointer; transition: background .2s, border-color .2s; }
+.isik-alt button:hover { border-color: var(--lacivert); }
+.isik-alt button:active { transform: translateY(1px); }
+.isik-alt [aria-pressed="true"] { background: var(--lacivert); color: var(--krem); }
+.sahneler i { flex: none; width: 26px; height: 26px; border-radius: 50%; background: linear-gradient(90deg, var(--a) 50%, var(--b) 50%); box-shadow: inset 0 0 0 1px rgb(15 27 45 / .3); }
+.birlikte { flex: none; }
+.birlikte svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+
+@media (max-width: 1080px) {
+  .isik-sar { margin-top: -32px; }
+  .isik-panel { gap: 24px 32px; padding: 24px; }
+  .lamba-ayar.sol { grid-column: 1; grid-row: 2; } .lamba-ayar.sag { grid-column: 2; grid-row: 2; }
+  .isik-panel { grid-template-columns: 1fr 1fr; } .cember { grid-column: 1 / -1; justify-self: center; }
+  .isik-alt { margin-top: 0; flex-wrap: wrap; }
+}
+@media (max-width: 760px) {
+  /* Telefonda oda üstte sabit kalır: ayarı değiştirirken ışığı görürsün. */
+  .isik-oda { position: sticky; top: 0; z-index: 1; aspect-ratio: 16 / 9; }
+  .isik-sar { margin-top: 0; padding-inline: 0; }
+  .isik-panel { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+  .cember { grid-row: 1; } .lamba-ayar.sol { grid-column: 1; grid-row: 2; } .lamba-ayar.sag { grid-column: 1; grid-row: 3; }
+  .renk-adi { margin-bottom: 8px; }
+  .sahneler { flex-wrap: nowrap; overflow-x: auto; margin-inline: -20px; padding: 4px 20px; scrollbar-width: none; }
+  .sahneler button { flex: none; }
+  .birlikte { width: 100%; justify-content: center; }
+}

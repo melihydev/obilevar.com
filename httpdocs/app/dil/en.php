@@ -10,7 +10,7 @@ return [
         'ana' => ['obilevar: the smart home that has even that', 'Light, heat and security in one app. Try the room: press the O and the heating starts before you get home.'],
         'urunler' => ['Smart home products: obilevar', 'Lamps, switches, sockets, thermostats, locks, cameras, sensors and speakers that all meet in one app.'],
         'simulasyon' => ['Simulation: obilevar', 'The obilevar home simulation.'],
-        'aydinlatma' => ['Smart lighting: obilevar', 'Lamps that come on at sunset and go off when you fall asleep. Slide the light and try it yourself.'],
+        'aydinlatma' => ['Smart lighting: obilevar', 'Lamps that come on at sunset and go off when you fall asleep. A day of light, from morning to night.'],
         'hakkimizda' => ['About: obilevar', 'Why obilevar exists, what happens when the internet drops and whether it suits a rented home.'],
         'iletisim' => ['Contact: obilevar', 'Tell us about your home and we will work out the right smart setup together.'],
         'gizlilik' => ['Privacy: obilevar', 'Where the details you type in the contact form are kept and how to have them deleted.'],
@@ -29,7 +29,6 @@ return [
         'sor' => 'Go on, ask.',
         'isitma' => ['Warm before I arrive?', 'Even that.', 'It knows you are on your way, so the room is ready when you open the door.', 'Feet in wool socks resting on a radiator by a snowy window'],
         'guvenlik' => ['What if I forget my keys?', 'Even that.', 'Open the door from your phone and it locks itself behind you.', 'A dark door with a smart lock, slightly open'],
-        'isik' => ['Did I turn the light off?', 'You did. Even that.', 'When you leave, whatever is still on goes off.', 'See lighting'],
         'kurulum' => 'Fit, connect, live.',
         'adim' => [
             ['Fit', 'Swap the lamp, valve and lock for the old ones. No broken walls.'],
@@ -38,6 +37,14 @@ return [
         ],
         'cagri' => [['Your home is ready.', 'Are you?'], 'Tell us about your home and we will plan the right setup together.'],
     ],
+    'isik' => [
+        'baslik' => 'Blue left, orange right?', 'cevap' => 'Even that.', 'metin' => 'Two lamps, any colour. Drag the handles around the wheel and the room changes with you.',
+        'gorsel' => 'Living room at night: a blue light bar on the left, an orange one on the right and a cat asleep on the sofa',
+        'panel' => 'Light controls', 'sol' => 'Left light', 'sag' => 'Right light', 'parlaklik' => 'Brightness', 'birlikte' => 'Keep both the same', 'kapali' => 'Off',
+        'topuz' => ['sol' => 'Left light colour', 'sag' => 'Right light colour'],
+        'sahneler' => 'Ready-made lights', 'sahne' => ['ates' => 'Ice and fire', 'gunbatimi' => 'Sunset', 'kutup' => 'Northern lights', 'film' => 'Movie night', 'okuma' => 'Reading'],
+        'beyaz' => 'White', 'sicak' => 'Warm white', 'renk' => ['Red', 'Orange', 'Yellow', 'Lime', 'Green', 'Mint', 'Turquoise', 'Blue', 'Deep blue', 'Purple', 'Magenta', 'Pink'],
+    ],
     'urunler' => [
         'baslik' => ['Whatever you need,', 'even that.'], 'metin' => 'From lamps to door locks, everything meets in the same app. Pick one, the rest can follow.',
         'tur' => 'Product type', 'hepsi' => 'All', 'sor' => 'Ask about this', 'durum' => 'Showing %d products', 'bos' => 'There are no products to show right now.',
@@ -45,9 +52,6 @@ return [
     'simulasyon' => ['baslik' => 'Simulation', 'metin' => 'This page is being prepared.'],
     'aydinlatma' => [
         'baslik' => ['Light that moves', 'before you do.'], 'metin' => 'On at sunset, off when you fall asleep. In between it does whatever you like.', 'dene' => 'Try the light',
-        'lamba' => 'Living room lamp', 'gorsel' => 'Living room in the evening: a lamp, a sofa and snow in the window',
-        'aciklama' => 'Slide to dim the light. Save the setting you like and it comes back by itself the next evening.',
-        'kaydet' => 'Save setting', 'sifirla' => 'Reset', 'kaydedildi' => 'Saved. It will look like this next time you visit.', 'sifirlandi' => 'Back to the original setting.',
         'gun' => 'A day at home',
         'saat' => [
             ['sabah', '07:00', 'The curtain opens and daylight fills the room. The lamp rests.', 'Living room filled with daylight'],
@@ -85,7 +89,7 @@ return [
             ['What do we store?', 'The name, email address, subject and message you type in the contact form. To stop repeated spam we also keep an unreadable digest of your IP address for one day.'],
             ['What for?', 'Only to reply to you. We send no adverts and never sell your details.'],
             ['Where is it kept?', 'In the site\'s own database. When a message arrives, a copy is emailed to ' . EPOSTA . '.'],
-            ['Any cookies?', 'Visitor pages use no cookies and no tracking code. The light setting you save on the lighting page stays in your own browser.'],
+            ['Any cookies?', 'Visitor pages use no cookies and no tracking code. The light colours you pick on the home page stay in your own browser.'],
             ['How do I have it deleted?', 'Write to ' . EPOSTA . ' and we will delete your message.'],
         ],
     ],

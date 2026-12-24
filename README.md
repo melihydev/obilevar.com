@@ -47,6 +47,10 @@ Altı ekran 390 × 844 px ölçüsünde çizildi: ana sayfa, açık menü, Aydı
 
 "O bile var" yazısındaki O harfi bir anahtardır. Basınca klimanın kapağı açılır, sıcaklık odaya yayılır ve derece 11'den 23'e çıkar. Derece hem klimanın ekranında hem de duvara vuran ışıkta yazar; rakamlar odanın perspektifiyle hesaplanır (`httpdocs/js/derece.js`). Klavyeyle de kullanılır ve `prefers-reduced-motion` ayarına uyar.
 
+## Işık simülasyonu
+
+Ana sayfada iki lambanın rengi ve parlaklığı ayrı ayrı seçilir. Odanın üç karesi vardır: ışıksız, yalnız sol lamba, yalnız sağ lamba. Tarayıcı bunları WebGL ile ışık uzayında toplar (ortam + sol × renk + sağ × renk), bu yüzden renkler duvarda ve eşyalarda gerçekteki gibi karışır (`httpdocs/js/isik.js`). Topuzlar klavyeyle de çalışır: sağ/sol ok renk, yukarı/aşağı ok canlılık. WebGL yoksa yerinde görsel kalır.
+
 ### Ürünler
 
 Ürünler Türkçe ve İngilizce olarak veritabanında durur, yönetim panelinden eklenip kaldırılır. İlk ürünler `httpdocs/app/veri/urunler.json` dosyasından yüklenir. PSD'de ilk iki tür çizildi, diğer türler aynı kart bileşeniyle devam eder.

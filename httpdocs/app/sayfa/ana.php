@@ -35,14 +35,11 @@
         <h3><?= e($m[0]) ?> <span><?= e($m[1]) ?></span></h3>
         <p><?= e($m[2]) ?></p>
       </article>
-<?php endforeach; $m = $a['isik']; ?>
-      <article class="isik-kart">
-        <?php parca('gorsel', ['ad' => 'aydinlatma', 'alt' => '']); ?>
-        <div><h3><?= e($m[0]) ?> <span><?= e($m[1]) ?></span></h3><p><?= e($m[2]) ?></p><?= buton($m[3], adres('aydinlatma')) ?></div>
-      </article>
+<?php endforeach; ?>
     </div>
   </div>
 </section>
+<?php parca('isik'); ?>
 <section class="bolum koyu" id="kurulum">
   <div class="sar">
     <h2><?= e($a['kurulum']) ?></h2>

@@ -7,10 +7,10 @@ return [
         'sss' => 'Sık sorulanlar', 'alt_menu' => 'Alt menü', 'not' => 'obilevar bir öğrenci projesidir. Marka ve ürünler hayalidir.', 'yaz' => 'Bize yaz',
     ],
     'meta' => [
-        'ana' => ['obilevar: O bile var diyen akıllı ev', 'Işık, ısı ve güvenlik tek uygulamada. Odayı dene: O harfine bas, sen gelmeden klima açılsın.'],
+        'ana' => ['obilevar: O bile var diyen akıllı ev', 'Işık, ısı ve güvenlik tek uygulamada. O harfine bas klima açılsın, iki lambanın rengini kendin seç.'],
         'urunler' => ['Akıllı ev ürünleri: obilevar', 'Lamba, anahtar, priz, termostat, kilit, kamera, sensör ve hoparlör. Hepsi aynı uygulamada buluşur.'],
         'simulasyon' => ['Simülasyon: obilevar', 'obilevar ev simülasyonu.'],
-        'aydinlatma' => ['Akıllı aydınlatma: obilevar', 'Gün batınca yanan, sen uyuyunca sönen lambalar. Işığı kaydırıp kendin dene.'],
+        'aydinlatma' => ['Akıllı aydınlatma: obilevar', 'Gün batınca yanan, sen uyuyunca sönen lambalar. Sabahtan geceye ışığın bir günü.'],
         'hakkimizda' => ['Hakkımızda: obilevar', 'obilevar neden var, internet kesilirse ne olur, kiracıya uyar mı? Aklına takılanların cevabı.'],
         'iletisim' => ['İletişim: obilevar', 'Evini anlat, sana uyan akıllı ev kurulumunu birlikte çıkaralım.'],
         'gizlilik' => ['Gizlilik: obilevar', 'İletişim formuna yazdığın bilgilerin nerede durduğu ve nasıl sildirileceği.'],
@@ -29,7 +29,6 @@ return [
         'sor' => 'Sor bakalım.',
         'isitma' => ['Eve varmadan ısınsa?', 'O bile var.', 'Yola çıktığını anlar, sen kapıyı açtığında oda hazır olur.', 'Karlı pencerenin önünde kalorifere uzanmış yün çoraplı ayaklar'],
         'guvenlik' => ['Anahtarı unutsam?', 'O bile var.', 'Kapıyı telefonundan açar, arkandan kendisi kilitler.', 'Akıllı kilitli, aralık duran koyu renk kapı'],
-        'isik' => ['Işığı kapattım mı?', 'Kapattın. O bile var.', 'Evden çıkınca açık kalan ne varsa söner.', 'Aydınlatmayı gör'],
         'kurulum' => 'Tak, bağla, yaşa.',
         'adim' => [
             ['Tak', 'Lambayı, vanayı ve kilidi eskisinin yerine tak. Duvar kırmak yok.'],
@@ -38,6 +37,14 @@ return [
         ],
         'cagri' => [['Evin hazır.', 'Ya sen?'], 'Evini anlat, sana uyan kurulumu birlikte çıkaralım.'],
     ],
+    'isik' => [
+        'baslik' => 'Sol mavi, sağ turuncu?', 'cevap' => 'O bile var.', 'metin' => 'İki lamba, istediğin renk. Topuzları çemberde sürükle, oda anında değişsin.',
+        'gorsel' => 'Gece salon: solda mavi, sağda turuncu yanan iki ışık çubuğu, ortada kanepede uyuyan kedi',
+        'panel' => 'Işık ayarları', 'sol' => 'Sol ışık', 'sag' => 'Sağ ışık', 'parlaklik' => 'Parlaklık', 'birlikte' => 'İkisi aynı olsun', 'kapali' => 'Kapalı',
+        'topuz' => ['sol' => 'Sol ışığın rengi', 'sag' => 'Sağ ışığın rengi'],
+        'sahneler' => 'Hazır ışıklar', 'sahne' => ['ates' => 'Buz ve ateş', 'gunbatimi' => 'Gün batımı', 'kutup' => 'Kutup ışığı', 'film' => 'Film gecesi', 'okuma' => 'Okuma'],
+        'beyaz' => 'Beyaz', 'sicak' => 'Sıcak beyaz', 'renk' => ['Kırmızı', 'Turuncu', 'Sarı', 'Fıstık yeşili', 'Yeşil', 'Su yeşili', 'Turkuaz', 'Mavi', 'Lacivert', 'Mor', 'Eflatun', 'Pembe'],
+    ],
     'urunler' => [
         'baslik' => ['Evde ne varsa,', 'o bile var.'], 'metin' => 'Lambadan kapı kilidine, hepsi aynı uygulamada buluşur. Birini seç, gerisi sonra gelir.',
         'tur' => 'Ürün türü', 'hepsi' => 'Hepsi', 'sor' => 'Bunu sor', 'durum' => '%d ürün gösteriliyor', 'bos' => 'Şu an gösterilecek ürün yok.',
@@ -45,9 +52,6 @@ return [
     'simulasyon' => ['baslik' => 'Simülasyon', 'metin' => 'Bu sayfa hazırlanıyor.'],
     'aydinlatma' => [
         'baslik' => ['Işık senden', 'önce davransın.'], 'metin' => 'Gün batınca yanar, sen uyuyunca söner. Arada ne istersen onu yapar.', 'dene' => 'Işığı dene',
-        'lamba' => 'Salon lambası', 'gorsel' => 'Akşam ışığında salon: lamba, kanepe ve pencerede kar',
-        'aciklama' => 'Parmağını kaydır, ışık kısılsın. Beğendiğin ayarı kaydet, ertesi akşam kendiliğinden gelsin.',
-        'kaydet' => 'Ayarı kaydet', 'sifirla' => 'Sıfırla', 'kaydedildi' => 'Kaydedildi. Bir dahaki gelişinde böyle açılacak.', 'sifirlandi' => 'Ayar ilk hâline döndü.',
         'gun' => 'Evde bir gün',
         'saat' => [
             ['sabah', '07.00', 'Perde aralanır, oda gün ışığıyla dolar. Lamba dinlenir.', 'Gün ışığıyla dolan salon'],
@@ -85,7 +89,7 @@ return [
             ['Neyi kaydediyoruz?', 'İletişim formuna yazdığın ad, e-posta adresi, konu ve mesajı. Art arda gönderilen istenmeyen mesajları durdurmak için IP adresinin geri okunamayan bir özetini de bir gün tutuyoruz.'],
             ['Ne için?', 'Yalnızca sana cevap vermek için. Reklam göndermiyoruz, bilgilerini satmıyoruz.'],
             ['Nerede duruyor?', 'Sitenin kendi veritabanında. Mesaj geldiğinde bir kopyası ' . EPOSTA . ' adresine e-posta olarak düşer.'],
-            ['Çerez var mı?', 'Ziyaretçi sayfalarında çerez ve izleme kodu yok. Aydınlatma sayfasında kaydettiğin ışık ayarı yalnızca kendi tarayıcında durur.'],
+            ['Çerez var mı?', 'Ziyaretçi sayfalarında çerez ve izleme kodu yok. Ana sayfada seçtiğin ışık renkleri yalnızca kendi tarayıcında durur.'],
             ['Nasıl sildiririm?', EPOSTA . ' adresine yaz, mesajını silelim.'],
         ],
     ],

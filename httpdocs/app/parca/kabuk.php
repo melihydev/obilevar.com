@@ -4,8 +4,8 @@ $meta = t("meta.$sayfa");
 $gercek = isset(SAYFALAR[$sayfa]);
 $url = $gercek ? site() . adres($sayfa) : null;
 $css = ['stil'];
-if (in_array($sayfa, ['ana'], true)) $css[] = 'klima';
-$js = ['menu', ...(['ana' => ['derece', 'klima'], 'urunler' => ['urunler'], 'aydinlatma' => ['isik'], 'iletisim' => ['form']][$sayfa] ?? [])];
+if (in_array($sayfa, ['ana'], true)) array_push($css, 'klima', 'isik');
+$js = ['menu', ...(['ana' => ['derece', 'klima', 'isik'], 'urunler' => ['urunler'], 'iletisim' => ['form']][$sayfa] ?? [])];
 $bayrak = JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG;
 ?>
 <!DOCTYPE html>

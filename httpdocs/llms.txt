@@ -4,9 +4,9 @@
 
 ## Sayfalar
 
-- [Ana Sayfa](https://obilevar.com/): Dört sahneli oda demosu
+- [Ana Sayfa](https://obilevar.com/): Dört sahneli oda demosu ve iki lambalı RGB ışık simülasyonu
 - [Ürünler](https://obilevar.com/urunler): Lamba, anahtar, priz, termostat, kilit, kamera, sensör ve hoparlörler
-- [Aydınlatma](https://obilevar.com/aydinlatma): Kısılabilen lamba demosu ve evde bir gün
+- [Aydınlatma](https://obilevar.com/aydinlatma): Işıkla evde bir gün
 - [Hakkımızda](https://obilevar.com/hakkimizda): Hikâye ve sık sorulan sorular
 - [İletişim](https://obilevar.com/iletisim): İletişim formu, info@obilevar.com
 
