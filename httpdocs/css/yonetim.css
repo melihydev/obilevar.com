@@ -1,0 +1,36 @@
+.yonetim { font-size: 16px; line-height: 25px; }
+.y-ust { background: var(--lacivert); color: var(--krem); }
+.y-ust :focus-visible { outline-color: var(--sari); }
+.y-ust .sar { min-height: 72px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 32px; }
+.y-ust nav { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.y-ust nav :is(a, button) { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0; border: 0; border-block: 3px solid transparent; background: none; color: inherit; font: 600 16px/24px var(--govde); text-decoration: none; cursor: pointer; }
+.y-ust nav :is(a, button):hover { color: var(--sari); }
+.y-ust [aria-current] { border-bottom-color: var(--sari) !important; }
+.sayi { min-width: 24px; padding: 0 7px; border-radius: 12px; background: var(--sari); color: var(--lacivert); text-align: center; }
+.yonetim main { padding-block: 48px 96px; }
+.yonetim h1 { font-size: clamp(32px, 4vw, 44px); margin-bottom: 24px; }
+.yonetim h2 { font-size: 24px; line-height: 32px; margin: 40px 0 12px; }
+.yonetim :is(h1, h2) > span { color: var(--kahve); }
+.yonetim em { padding: 2px 8px; border-radius: 4px; background: var(--sari); font: 700 13px/20px var(--govde); vertical-align: middle; }
+.dar { max-width: 440px; } .dar > p { margin-bottom: 24px; }
+.bildirim { margin-bottom: 24px; padding: 14px 20px; border-radius: var(--kose); background: var(--lacivert); color: var(--krem); font-weight: 600; }
+.y-baslik { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; }
+.y-liste li { display: grid; grid-template-columns: 96px 1fr auto; align-items: center; gap: 20px; padding-block: 12px; border-top: 1px solid var(--cizgi); }
+.y-liste img { border-radius: 6px; object-fit: cover; }
+.y-liste strong { font-size: 18px; } .y-liste p { color: var(--gri); }
+.gizlenen img { opacity: .4; }
+.y-is { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.y-is :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--lacivert); font: 700 16px/24px var(--govde); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.y-is .sil { color: var(--hata); }
+.y-form { max-width: 860px; }
+.iki-alan { display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; align-items: start; }
+.y-form fieldset { margin-bottom: 20px; padding: 0; border: 0; display: flex; flex-wrap: wrap; gap: 0 24px; }
+.y-form legend { font-weight: 600; }
+.y-form :is(fieldset label, .tik) { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; }
+.y-form [type="checkbox"] { width: 22px; height: 22px; accent-color: var(--lacivert); }
+.y-form .butonlar { margin-top: 20px; }
+#onizleme { margin-bottom: 12px; border-radius: var(--kose); object-fit: cover; aspect-ratio: 32 / 27; } #onizleme[hidden] { display: none; }
+.y-mesaj li { padding: 24px 0 12px; border-top: 1px solid var(--cizgi); } .y-mesaj h2 { margin: 0; } .y-mesaj .ince { margin-top: 4px; }
+.govde { max-width: 720px; margin: 12px 0; font-size: 18px; line-height: 28px; overflow-wrap: anywhere; }
+.y-sayfa { display: flex; gap: 8px; margin-top: 24px; } .y-sayfa a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: var(--kose); } .y-sayfa [aria-current] { background: var(--lacivert); color: var(--krem); }
+@media (max-width: 760px) { .iki-alan { grid-template-columns: 1fr; } .y-liste li { grid-template-columns: 72px 1fr; gap: 4px 16px; } .y-liste .y-is { grid-column: 2; } }
