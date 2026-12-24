@@ -8,7 +8,6 @@
 }
 * { box-sizing: border-box; margin: 0; }
 body { background: var(--lacivert); color: var(--krem); font: 400 18px/28px var(--govde); }
-.ust { height: 88px; padding-inline: max(20px, calc(50vw - 600px)); display: flex; align-items: center; }
 
 .giris { position: relative; height: 760px; overflow: hidden; --isi: 0%; transition: --isi .9s ease-in; }
 .giris[data-klima="acik"] { --isi: 130%; transition: --isi 2.8s cubic-bezier(.35, 0, .3, 1) .75s; }

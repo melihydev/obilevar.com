@@ -1,0 +1,1128 @@
+{
+ "kategoriler": [
+  {
+   "id": "lamba",
+   "ad": {
+    "tr": "Lambalar",
+    "en": "Lamps"
+   }
+  },
+  {
+   "id": "anahtar",
+   "ad": {
+    "tr": "Anahtarlar",
+    "en": "Switches"
+   }
+  },
+  {
+   "id": "priz",
+   "ad": {
+    "tr": "Prizler",
+    "en": "Plugs and sockets"
+   }
+  },
+  {
+   "id": "termostat",
+   "ad": {
+    "tr": "Termostatlar",
+    "en": "Thermostats"
+   }
+  },
+  {
+   "id": "kilit",
+   "ad": {
+    "tr": "Kilitler",
+    "en": "Locks"
+   }
+  },
+  {
+   "id": "kamera",
+   "ad": {
+    "tr": "Kameralar",
+    "en": "Cameras"
+   }
+  },
+  {
+   "id": "sensor",
+   "ad": {
+    "tr": "Sensörler",
+    "en": "Sensors"
+   }
+  },
+  {
+   "id": "hoparlor",
+   "ad": {
+    "tr": "Hoparlörler",
+    "en": "Speakers"
+   }
+  }
+ ],
+ "ozellikler": {
+  "wifi": {
+   "tr": "Wi-Fi",
+   "en": "Wi-Fi"
+  },
+  "zigbee": {
+   "tr": "Zigbee",
+   "en": "Zigbee"
+  },
+  "bluetooth": {
+   "tr": "Bluetooth",
+   "en": "Bluetooth"
+  },
+  "kablolu": {
+   "tr": "Kablolu",
+   "en": "Wired"
+  },
+  "pilli": {
+   "tr": "Pilli",
+   "en": "Battery"
+  },
+  "sarjli": {
+   "tr": "Şarjlı",
+   "en": "Rechargeable"
+  },
+  "usbc": {
+   "tr": "USB-C",
+   "en": "USB-C"
+  },
+  "230v": {
+   "tr": "230 V",
+   "en": "230 V"
+  },
+  "dismekan": {
+   "tr": "Dış mekân",
+   "en": "Outdoor"
+  },
+  "gunes": {
+   "tr": "Güneş enerjili",
+   "en": "Solar"
+  },
+  "duy": {
+   "tr": "E27 duy",
+   "en": "E27 socket"
+  }
+ },
+ "urunler": [
+  {
+   "id": "kure-masa-lambasi",
+   "kategori": "lamba",
+   "gorsel": "kure-masa-lambasi.webp",
+   "ad": {
+    "tr": "Küre masa lambası",
+    "en": "Globe table lamp"
+   },
+   "aciklama": {
+    "tr": "Yumuşak, gölgesiz ışık. Başucuna çok yakışır.",
+    "en": "Soft light without harsh shadows. Made for the bedside."
+   },
+   "ozellikler": [
+    "wifi",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "mantar-lamba",
+   "kategori": "lamba",
+   "gorsel": "mantar-lamba.webp",
+   "ad": {
+    "tr": "Mantar lamba",
+    "en": "Mushroom lamp"
+   },
+   "aciklama": {
+    "tr": "Şapkasına dokun, ışık üç kademede kısılsın.",
+    "en": "Tap the cap to dim it in three steps."
+   },
+   "ozellikler": [
+    "wifi",
+    "sarjli"
+   ]
+  },
+  {
+   "id": "kemerli-lambader",
+   "kategori": "lamba",
+   "gorsel": "kemerli-lambader.webp",
+   "ad": {
+    "tr": "Kemerli lambader",
+    "en": "Arc floor lamp"
+   },
+   "aciklama": {
+    "tr": "Koltuğun arkasından uzanır, kitabının üstünü aydınlatır.",
+    "en": "Reaches over the sofa and lights your book."
+   },
+   "ozellikler": [
+    "wifi",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "hasir-sarkit",
+   "kategori": "lamba",
+   "gorsel": "hasir-sarkit.webp",
+   "ad": {
+    "tr": "Hasır sarkıt",
+    "en": "Woven pendant"
+   },
+   "aciklama": {
+    "tr": "Işığı örgüsünden süzer, masaya desen düşürür.",
+    "en": "Filters light through its weave onto the table."
+   },
+   "ozellikler": [
+    "zigbee",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "cubuk-duvar-lambasi",
+   "kategori": "lamba",
+   "gorsel": "cubuk-duvar-lambasi.webp",
+   "ad": {
+    "tr": "Çubuk duvar lambası",
+    "en": "Bar wall light"
+   },
+   "aciklama": {
+    "tr": "Koridorda gece seni görür, kısık yanar.",
+    "en": "Notices you in the hallway at night and stays dim."
+   },
+   "ozellikler": [
+    "zigbee",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "mimar-masa-lambasi",
+   "kategori": "lamba",
+   "gorsel": "mimar-masa-lambasi.webp",
+   "ad": {
+    "tr": "Mimar masa lambası",
+    "en": "Architect desk lamp"
+   },
+   "aciklama": {
+    "tr": "Eklemli kolu ışığı tam çalıştığın yere getirir.",
+    "en": "Its jointed arm puts light right where you work."
+   },
+   "ozellikler": [
+    "wifi",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "renkli-ampul",
+   "kategori": "lamba",
+   "gorsel": "renkli-ampul.webp",
+   "ad": {
+    "tr": "Renkli ampul",
+    "en": "Colour bulb"
+   },
+   "aciklama": {
+    "tr": "Eski lambanı atma, ampulünü değiştir yeter.",
+    "en": "Keep your old lamp and just change the bulb."
+   },
+   "ozellikler": [
+    "wifi",
+    "duy"
+   ]
+  },
+  {
+   "id": "tekli-anahtar",
+   "kategori": "anahtar",
+   "gorsel": "tekli-anahtar.webp",
+   "ad": {
+    "tr": "Tekli anahtar",
+    "en": "Single switch"
+   },
+   "aciklama": {
+    "tr": "Eskisinin yerine takılır, alışkanlığın değişmez.",
+    "en": "Replaces the old one, keeps your habits."
+   },
+   "ozellikler": [
+    "zigbee",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "ikili-anahtar",
+   "kategori": "anahtar",
+   "gorsel": "ikili-anahtar.webp",
+   "ad": {
+    "tr": "İkili anahtar",
+    "en": "Double switch"
+   },
+   "aciklama": {
+    "tr": "Salon bir tuşta, balkon öbüründe.",
+    "en": "Living room on one key, balcony on the other."
+   },
+   "ozellikler": [
+    "zigbee",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "dortlu-sahne-paneli",
+   "kategori": "anahtar",
+   "gorsel": "dortlu-sahne-paneli.webp",
+   "ad": {
+    "tr": "Dörtlü sahne paneli",
+    "en": "Four scene panel"
+   },
+   "aciklama": {
+    "tr": "Akşam, Sabah, Film gecesi, Evde yokum. Hepsi tek panelde.",
+    "en": "Evening, Morning, Movie night, Away. All on one panel."
+   },
+   "ozellikler": [
+    "zigbee",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "cevirmeli-kisici",
+   "kategori": "anahtar",
+   "gorsel": "cevirmeli-kisici.webp",
+   "ad": {
+    "tr": "Çevirmeli kısıcı",
+    "en": "Rotary dimmer"
+   },
+   "aciklama": {
+    "tr": "Çevir, ışık yavaşça kısılsın.",
+    "en": "Turn it and the light eases down."
+   },
+   "ozellikler": [
+    "zigbee",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "cam-anahtar",
+   "kategori": "anahtar",
+   "gorsel": "cam-anahtar.webp",
+   "ad": {
+    "tr": "Cam anahtar",
+    "en": "Glass switch"
+   },
+   "aciklama": {
+    "tr": "Dokunman yeter. Düz cam yüzey, tek silişte temiz.",
+    "en": "Just touch it. The flat glass wipes clean in one go."
+   },
+   "ozellikler": [
+    "wifi",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "mandalli-anahtar",
+   "kategori": "anahtar",
+   "gorsel": "mandalli-anahtar.webp",
+   "ad": {
+    "tr": "Mandallı anahtar",
+    "en": "Toggle switch"
+   },
+   "aciklama": {
+    "tr": "Eski usul mandal, yeni usul akıl.",
+    "en": "An old school lever with new school wits."
+   },
+   "ozellikler": [
+    "zigbee",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "tasinir-dugme",
+   "kategori": "anahtar",
+   "gorsel": "tasinir-dugme.webp",
+   "ad": {
+    "tr": "Taşınır düğme",
+    "en": "Portable button"
+   },
+   "aciklama": {
+    "tr": "Komodine, masaya, buzdolabına. Nereye koyarsan orada çalışır.",
+    "en": "Nightstand, desk or fridge. It works wherever you put it."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "pilli"
+   ]
+  },
+  {
+   "id": "cevirmeli-kup",
+   "kategori": "anahtar",
+   "gorsel": "cevirmeli-kup.webp",
+   "ad": {
+    "tr": "Çevirmeli küp",
+    "en": "Control cube"
+   },
+   "aciklama": {
+    "tr": "Hangi yüzü üstteyse o sahne açılır.",
+    "en": "Whichever side faces up sets the scene."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "pilli"
+   ]
+  },
+  {
+   "id": "miknatisli-kumanda",
+   "kategori": "anahtar",
+   "gorsel": "miknatisli-kumanda.webp",
+   "ad": {
+    "tr": "Mıknatıslı kumanda",
+    "en": "Magnetic remote"
+   },
+   "aciklama": {
+    "tr": "Duvardaki yuvasından çıkar, koltuğa götür.",
+    "en": "Lift it off the wall and take it to the sofa."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "pilli"
+   ]
+  },
+  {
+   "id": "tekli-akilli-priz",
+   "kategori": "priz",
+   "gorsel": "tekli-akilli-priz.webp",
+   "ad": {
+    "tr": "Tekli akıllı priz",
+    "en": "Smart plug"
+   },
+   "aciklama": {
+    "tr": "Ütü açık mı kaldı? Uzaktan kapat.",
+    "en": "Left the iron on? Switch it off from afar."
+   },
+   "ozellikler": [
+    "wifi",
+    "230v"
+   ]
+  },
+  {
+   "id": "mini-priz",
+   "kategori": "priz",
+   "gorsel": "mini-priz.webp",
+   "ad": {
+    "tr": "Mini priz",
+    "en": "Mini plug"
+   },
+   "aciklama": {
+    "tr": "Yanındaki prizi kapatmaz, yer kaplamaz.",
+    "en": "Small enough to leave the next socket free."
+   },
+   "ozellikler": [
+    "wifi",
+    "230v"
+   ]
+  },
+  {
+   "id": "duvar-prizi",
+   "kategori": "priz",
+   "gorsel": "duvar-prizi.webp",
+   "ad": {
+    "tr": "Duvar prizi",
+    "en": "Wall socket"
+   },
+   "aciklama": {
+    "tr": "Sıva altına takılır, tüketimi gösterir.",
+    "en": "Fits flush in the wall and shows usage."
+   },
+   "ozellikler": [
+    "zigbee",
+    "230v"
+   ]
+  },
+  {
+   "id": "usb-li-duvar-prizi",
+   "kategori": "priz",
+   "gorsel": "usb-li-duvar-prizi.webp",
+   "ad": {
+    "tr": "USB'li duvar prizi",
+    "en": "Wall socket with USB"
+   },
+   "aciklama": {
+    "tr": "Şarj adaptörünü çekmeceye kaldır.",
+    "en": "Put the charger back in the drawer."
+   },
+   "ozellikler": [
+    "zigbee",
+    "230v"
+   ]
+  },
+  {
+   "id": "uclu-uzatma",
+   "kategori": "priz",
+   "gorsel": "uclu-uzatma.webp",
+   "ad": {
+    "tr": "Üçlü uzatma",
+    "en": "Three way strip"
+   },
+   "aciklama": {
+    "tr": "Her yuvası ayrı ayrı açılıp kapanır.",
+    "en": "Every outlet switches on its own."
+   },
+   "ozellikler": [
+    "wifi",
+    "230v"
+   ]
+  },
+  {
+   "id": "kup-coklayici",
+   "kategori": "priz",
+   "gorsel": "kup-coklayici.webp",
+   "ad": {
+    "tr": "Küp çoklayıcı",
+    "en": "Cube splitter"
+   },
+   "aciklama": {
+    "tr": "Masanın üstünde duran dört yönlü priz.",
+    "en": "A four sided outlet that sits on the desk."
+   },
+   "ozellikler": [
+    "wifi",
+    "230v"
+   ]
+  },
+  {
+   "id": "bahce-prizi",
+   "kategori": "priz",
+   "gorsel": "bahce-prizi.webp",
+   "ad": {
+    "tr": "Bahçe prizi",
+    "en": "Outdoor socket"
+   },
+   "aciklama": {
+    "tr": "Kapağı yağmurdan korur, bahçe ışıkları zamanında yanar.",
+    "en": "A lid against rain, garden lights on time."
+   },
+   "ozellikler": [
+    "wifi",
+    "dismekan"
+   ]
+  },
+  {
+   "id": "ray-tipi-priz",
+   "kategori": "priz",
+   "gorsel": "ray-tipi-priz.webp",
+   "ad": {
+    "tr": "Ray tipi priz",
+    "en": "Track socket"
+   },
+   "aciklama": {
+    "tr": "Mutfak tezgâhında prizleri istediğin yere kaydır.",
+    "en": "Slide the outlets where you need them on the counter."
+   },
+   "ozellikler": [
+    "zigbee",
+    "230v"
+   ]
+  },
+  {
+   "id": "yuvarlak-termostat",
+   "kategori": "termostat",
+   "gorsel": "yuvarlak-termostat.webp",
+   "ad": {
+    "tr": "Yuvarlak termostat",
+    "en": "Round thermostat"
+   },
+   "aciklama": {
+    "tr": "Halkasını çevir, evin derecesi değişsin.",
+    "en": "Turn the ring to set the temperature."
+   },
+   "ozellikler": [
+    "wifi",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "kare-termostat",
+   "kategori": "termostat",
+   "gorsel": "kare-termostat.webp",
+   "ad": {
+    "tr": "Kare termostat",
+    "en": "Square thermostat"
+   },
+   "aciklama": {
+    "tr": "Az yer kaplar, dereceyi uzaktan okursun.",
+    "en": "Compact, yet readable from across the room."
+   },
+   "ozellikler": [
+    "wifi",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "petek-vanasi",
+   "kategori": "termostat",
+   "gorsel": "petek-vanasi.webp",
+   "ad": {
+    "tr": "Petek vanası",
+    "en": "Radiator valve"
+   },
+   "aciklama": {
+    "tr": "Her odayı kendi derecesinde tutar.",
+    "en": "Keeps every room at its own temperature."
+   },
+   "ozellikler": [
+    "zigbee",
+    "pilli"
+   ]
+  },
+  {
+   "id": "klima-kumandasi",
+   "kategori": "termostat",
+   "gorsel": "klima-kumandasi.webp",
+   "ad": {
+    "tr": "Klima kumandası",
+    "en": "AC controller"
+   },
+   "aciklama": {
+    "tr": "Eski klimanı da akıllı yapar.",
+    "en": "Makes your old air conditioner smart too."
+   },
+   "ozellikler": [
+    "wifi",
+    "usbc"
+   ]
+  },
+  {
+   "id": "masa-termostati",
+   "kategori": "termostat",
+   "gorsel": "masa-termostati.webp",
+   "ad": {
+    "tr": "Masa termostatı",
+    "en": "Desk thermostat"
+   },
+   "aciklama": {
+    "tr": "Kablosuz. Hangi odadaysan dereceyi orada ölçer.",
+    "en": "Wireless. Measures the room you are actually in."
+   },
+   "ozellikler": [
+    "zigbee",
+    "sarjli"
+   ]
+  },
+  {
+   "id": "yerden-isitma-paneli",
+   "kategori": "termostat",
+   "gorsel": "yerden-isitma-paneli.webp",
+   "ad": {
+    "tr": "Yerden ısıtma paneli",
+    "en": "Floor heating panel"
+   },
+   "aciklama": {
+    "tr": "Banyo zemini, alarmından on dakika önce ısınır.",
+    "en": "Warms the bathroom floor ten minutes before your alarm."
+   },
+   "ozellikler": [
+    "wifi",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "sifreli-kapi-kolu",
+   "kategori": "kilit",
+   "gorsel": "sifreli-kapi-kolu.webp",
+   "ad": {
+    "tr": "Şifreli kapı kolu",
+    "en": "Keypad handle"
+   },
+   "aciklama": {
+    "tr": "Kol ve tuş takımı tek parça. Anahtar taşıma.",
+    "en": "Handle and keypad in one. No keys to carry."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "pilli"
+   ]
+  },
+  {
+   "id": "yuvarlak-silindir-kilit",
+   "kategori": "kilit",
+   "gorsel": "yuvarlak-silindir-kilit.webp",
+   "ad": {
+    "tr": "Yuvarlak silindir kilit",
+    "en": "Round cylinder lock"
+   },
+   "aciklama": {
+    "tr": "Mevcut kapına içeriden takılır, dışarıdan belli olmaz.",
+    "en": "Fits inside your door and stays invisible outside."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "pilli"
+   ]
+  },
+  {
+   "id": "parmak-izli-kilit",
+   "kategori": "kilit",
+   "gorsel": "parmak-izli-kilit.webp",
+   "ad": {
+    "tr": "Parmak izli kilit",
+    "en": "Fingerprint lock"
+   },
+   "aciklama": {
+    "tr": "Parmağını koy, kapı açılsın. Ailece tanır.",
+    "en": "Touch it and it opens. Knows the whole family."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "pilli"
+   ]
+  },
+  {
+   "id": "kartli-kilit",
+   "kategori": "kilit",
+   "gorsel": "kartli-kilit.webp",
+   "ad": {
+    "tr": "Kartlı kilit",
+    "en": "Card lock"
+   },
+   "aciklama": {
+    "tr": "Misafirine kart ver, giderken geri al.",
+    "en": "Hand guests a card, take it back when they leave."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "pilli"
+   ]
+  },
+  {
+   "id": "kancali-surgu",
+   "kategori": "kilit",
+   "gorsel": "kancali-surgu.webp",
+   "ad": {
+    "tr": "Kancalı sürgü",
+    "en": "Deadbolt"
+   },
+   "aciklama": {
+    "tr": "İkinci kilit isteyen kapılara.",
+    "en": "For doors that want a second lock."
+   },
+   "ozellikler": [
+    "zigbee",
+    "pilli"
+   ]
+  },
+  {
+   "id": "asma-kilit",
+   "kategori": "kilit",
+   "gorsel": "asma-kilit.webp",
+   "ad": {
+    "tr": "Asma kilit",
+    "en": "Smart padlock"
+   },
+   "aciklama": {
+    "tr": "Bisiklet, depo, dolap. Telefonunla açılır.",
+    "en": "Bike, shed or locker. Opens with your phone."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "sarjli"
+   ]
+  },
+  {
+   "id": "cam-kapi-kilidi",
+   "kategori": "kilit",
+   "gorsel": "cam-kapi-kilidi.webp",
+   "ad": {
+    "tr": "Cam kapı kilidi",
+    "en": "Glass door lock"
+   },
+   "aciklama": {
+    "tr": "Cam kapıyı delmeden takılır.",
+    "en": "Fits glass doors without drilling."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "pilli"
+   ]
+  },
+  {
+   "id": "dolap-kilidi",
+   "kategori": "kilit",
+   "gorsel": "dolap-kilidi.webp",
+   "ad": {
+    "tr": "Dolap kilidi",
+    "en": "Cabinet lock"
+   },
+   "aciklama": {
+    "tr": "İlaç dolabı çocuklara kapalı, sana açık.",
+    "en": "Medicine cabinet closed to kids, open to you."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "pilli"
+   ]
+  },
+  {
+   "id": "bahce-kapisi-kilidi",
+   "kategori": "kilit",
+   "gorsel": "bahce-kapisi-kilidi.webp",
+   "ad": {
+    "tr": "Bahçe kapısı kilidi",
+    "en": "Gate lock"
+   },
+   "aciklama": {
+    "tr": "Yağmura dayanır, kapıyı arkandan kilitler.",
+    "en": "Shrugs off rain and locks up behind you."
+   },
+   "ozellikler": [
+    "zigbee",
+    "dismekan"
+   ]
+  },
+  {
+   "id": "anahtar-kutusu",
+   "kategori": "kilit",
+   "gorsel": "anahtar-kutusu.webp",
+   "ad": {
+    "tr": "Anahtar kutusu",
+    "en": "Key box"
+   },
+   "aciklama": {
+    "tr": "Yedek anahtarı paspasın altından çıkar.",
+    "en": "Move the spare key out from under the mat."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "dismekan"
+   ]
+  },
+  {
+   "id": "kapi-zilli-kilit",
+   "kategori": "kilit",
+   "gorsel": "kapi-zilli-kilit.webp",
+   "ad": {
+    "tr": "Kapı zilli kilit",
+    "en": "Doorbell lock"
+   },
+   "aciklama": {
+    "tr": "Zil çalar, kimin geldiğini görür, kapıyı açarsın.",
+    "en": "It rings, you see who it is, you open."
+   },
+   "ozellikler": [
+    "wifi",
+    "pilli"
+   ]
+  },
+  {
+   "id": "kapi-zili-kamerasi",
+   "kategori": "kamera",
+   "gorsel": "kapi-zili-kamerasi.webp",
+   "ad": {
+    "tr": "Kapı zili kamerası",
+    "en": "Doorbell camera"
+   },
+   "aciklama": {
+    "tr": "Kargo geldiğinde evde olman gerekmez.",
+    "en": "No need to be home when the parcel arrives."
+   },
+   "ozellikler": [
+    "wifi",
+    "dismekan"
+   ]
+  },
+  {
+   "id": "ic-mekan-kamerasi",
+   "kategori": "kamera",
+   "gorsel": "ic-mekan-kamerasi.webp",
+   "ad": {
+    "tr": "İç mekân kamerası",
+    "en": "Indoor camera"
+   },
+   "aciklama": {
+    "tr": "Kapağını kapatırsan görmez. Söz.",
+    "en": "Close its shutter and it can't see. Promise."
+   },
+   "ozellikler": [
+    "wifi",
+    "usbc"
+   ]
+  },
+  {
+   "id": "donen-kamera",
+   "kategori": "kamera",
+   "gorsel": "donen-kamera.webp",
+   "ad": {
+    "tr": "Dönen kamera",
+    "en": "Pan camera"
+   },
+   "aciklama": {
+    "tr": "Kedinin hangi koltukta olduğunu bulur.",
+    "en": "Finds out which sofa the cat is on."
+   },
+   "ozellikler": [
+    "wifi",
+    "usbc"
+   ]
+  },
+  {
+   "id": "bahce-kamerasi",
+   "kategori": "kamera",
+   "gorsel": "bahce-kamerasi.webp",
+   "ad": {
+    "tr": "Bahçe kamerası",
+    "en": "Garden camera"
+   },
+   "aciklama": {
+    "tr": "Gece görür, yağmurda çalışır.",
+    "en": "Sees at night, works in the rain."
+   },
+   "ozellikler": [
+    "wifi",
+    "dismekan"
+   ]
+  },
+  {
+   "id": "isikli-kamera",
+   "kategori": "kamera",
+   "gorsel": "isikli-kamera.webp",
+   "ad": {
+    "tr": "Işıklı kamera",
+    "en": "Floodlight camera"
+   },
+   "aciklama": {
+    "tr": "Hareket görürse önce ışığı yakar.",
+    "en": "Turns the light on first when something moves."
+   },
+   "ozellikler": [
+    "wifi",
+    "dismekan"
+   ]
+  },
+  {
+   "id": "gunes-panelli-kamera",
+   "kategori": "kamera",
+   "gorsel": "gunes-panelli-kamera.webp",
+   "ad": {
+    "tr": "Güneş panelli kamera",
+    "en": "Solar camera"
+   },
+   "aciklama": {
+    "tr": "Kablo yok, priz yok. Güneş yeter.",
+    "en": "No cable, no socket. Sunshine will do."
+   },
+   "ozellikler": [
+    "wifi",
+    "gunes"
+   ]
+  },
+  {
+   "id": "hareket-sensoru",
+   "kategori": "sensor",
+   "gorsel": "hareket-sensoru.webp",
+   "ad": {
+    "tr": "Hareket sensörü",
+    "en": "Motion sensor"
+   },
+   "aciklama": {
+    "tr": "Koridora adım at, ışık yansın.",
+    "en": "Step into the hallway and the light comes on."
+   },
+   "ozellikler": [
+    "zigbee",
+    "pilli"
+   ]
+  },
+  {
+   "id": "kapi-ve-pencere-sensoru",
+   "kategori": "sensor",
+   "gorsel": "kapi-ve-pencere-sensoru.webp",
+   "ad": {
+    "tr": "Kapı ve pencere sensörü",
+    "en": "Door and window sensor"
+   },
+   "aciklama": {
+    "tr": "Pencere açık kaldıysa çıkarken söyler.",
+    "en": "Tells you on your way out if a window is open."
+   },
+   "ozellikler": [
+    "zigbee",
+    "pilli"
+   ]
+  },
+  {
+   "id": "su-kacagi-sensoru",
+   "kategori": "sensor",
+   "gorsel": "su-kacagi-sensoru.webp",
+   "ad": {
+    "tr": "Su kaçağı sensörü",
+    "en": "Water leak sensor"
+   },
+   "aciklama": {
+    "tr": "Çamaşır makinesinin altına koy, unut.",
+    "en": "Put it under the washing machine and forget it."
+   },
+   "ozellikler": [
+    "zigbee",
+    "pilli"
+   ]
+  },
+  {
+   "id": "duman-dedektoru",
+   "kategori": "sensor",
+   "gorsel": "duman-dedektoru.webp",
+   "ad": {
+    "tr": "Duman dedektörü",
+    "en": "Smoke detector"
+   },
+   "aciklama": {
+    "tr": "Evde değilsen de haber verir.",
+    "en": "Lets you know even when you're out."
+   },
+   "ozellikler": [
+    "zigbee",
+    "pilli"
+   ]
+  },
+  {
+   "id": "sicaklik-ve-nem-olcer",
+   "kategori": "sensor",
+   "gorsel": "sicaklik-ve-nem-olcer.webp",
+   "ad": {
+    "tr": "Sıcaklık ve nem ölçer",
+    "en": "Temperature and humidity meter"
+   },
+   "aciklama": {
+    "tr": "Bebek odası kaç derece, bir bakışta gör.",
+    "en": "See the nursery temperature at a glance."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "pilli"
+   ]
+  },
+  {
+   "id": "hava-kalitesi-olcer",
+   "kategori": "sensor",
+   "gorsel": "hava-kalitesi-olcer.webp",
+   "ad": {
+    "tr": "Hava kalitesi ölçer",
+    "en": "Air quality monitor"
+   },
+   "aciklama": {
+    "tr": "Pencere açma vaktini renginden anlarsın.",
+    "en": "Its colour tells you when to open a window."
+   },
+   "ozellikler": [
+    "wifi",
+    "usbc"
+   ]
+  },
+  {
+   "id": "mini-hoparlor",
+   "kategori": "hoparlor",
+   "gorsel": "mini-hoparlor.webp",
+   "ad": {
+    "tr": "Mini hoparlör",
+    "en": "Mini speaker"
+   },
+   "aciklama": {
+    "tr": "Mutfağa bir tane, tarifi o okusun.",
+    "en": "One for the kitchen, let it read the recipe."
+   },
+   "ozellikler": [
+    "wifi",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "silindir-hoparlor",
+   "kategori": "hoparlor",
+   "gorsel": "silindir-hoparlor.webp",
+   "ad": {
+    "tr": "Silindir hoparlör",
+    "en": "Cylinder speaker"
+   },
+   "aciklama": {
+    "tr": "Sesi odanın her köşesine aynı dağıtır.",
+    "en": "Fills every corner of the room evenly."
+   },
+   "ozellikler": [
+    "wifi",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "raf-hoparloru",
+   "kategori": "hoparlor",
+   "gorsel": "raf-hoparloru.webp",
+   "ad": {
+    "tr": "Raf hoparlörü",
+    "en": "Bookshelf speaker"
+   },
+   "aciklama": {
+    "tr": "İki tanesini yan yana koy, stereo çalsın.",
+    "en": "Put two side by side for stereo."
+   },
+   "ozellikler": [
+    "wifi",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "televizyon-hoparloru",
+   "kategori": "hoparlor",
+   "gorsel": "televizyon-hoparloru.webp",
+   "ad": {
+    "tr": "Televizyon hoparlörü",
+    "en": "Soundbar"
+   },
+   "aciklama": {
+    "tr": "Film gecesi sahnesiyle birlikte açılır.",
+    "en": "Wakes up with the Movie night scene."
+   },
+   "ozellikler": [
+    "wifi",
+    "kablolu"
+   ]
+  },
+  {
+   "id": "tasinabilir-hoparlor",
+   "kategori": "hoparlor",
+   "gorsel": "tasinabilir-hoparlor.webp",
+   "ad": {
+    "tr": "Taşınabilir hoparlör",
+    "en": "Portable speaker"
+   },
+   "aciklama": {
+    "tr": "Balkona götür, müzik kaldığı yerden sürsün.",
+    "en": "Take it to the balcony, the music follows."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "sarjli"
+   ]
+  },
+  {
+   "id": "banyo-hoparloru",
+   "kategori": "hoparlor",
+   "gorsel": "banyo-hoparloru.webp",
+   "ad": {
+    "tr": "Banyo hoparlörü",
+    "en": "Bathroom speaker"
+   },
+   "aciklama": {
+    "tr": "Duşta şarkı söyleyenlere eşlik eder.",
+    "en": "Backing vocals for shower singers."
+   },
+   "ozellikler": [
+    "bluetooth",
+    "sarjli"
+   ]
+  },
+  {
+   "id": "tavan-hoparloru",
+   "kategori": "hoparlor",
+   "gorsel": "tavan-hoparloru.webp",
+   "ad": {
+    "tr": "Tavan hoparlörü",
+    "en": "Ceiling speaker"
+   },
+   "aciklama": {
+    "tr": "Görünmez, yalnız duyulur.",
+    "en": "Heard, not seen."
+   },
+   "ozellikler": [
+    "wifi",
+    "kablolu"
+   ]
+  }
+ ]
+}

@@ -11,14 +11,17 @@ Web Tasarımının Temelleri dersi final projesidir. Arayüz, Grafik Animasyon 1
 ## Planlanan kapsam
 
 - Ana sayfa ve dört sahneli oda demosu (Akşam, Sabah, Film gecesi, Evde yokum)
-- İki iç sayfa, iletişim formu ve özel 404 sayfası
+- Ürünler: 8 türde 60 hayali ürün, türe göre süzme
+- Simülasyon: akıllı ev arayüzlü ev modeli (içeriği hazırlanıyor)
+- Aydınlatma, Hakkımızda, iletişim formu ve özel 404 sayfası
+- Yönetim paneli: ürün ekleme ve kaldırma, gelen iletişim mesajlarını görme
 - Türkçe ve İngilizce sürüm
 - Mobile first tasarım: 390, 768 ve 1440 px
 - Erişilebilirlik, performans ve SEO çalışmaları
 
 ## Tasarım
 
-Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Aydınlatma, Hakkımızda ve ana sayfanın beş durumu (klima kapalı, klima açık, Sabah, Film gecesi, Evde yokum). PSD dosyası boyutu nedeniyle depoda tutulmaz.
+Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Ürünler, Aydınlatma, Hakkımızda ve ana sayfanın beş durumu (klima kapalı, klima açık, Sabah, Film gecesi, Evde yokum). PSD dosyası boyutu nedeniyle depoda tutulmaz.
 
 | Klima kapalı | Klima açık |
 |---|---|
@@ -33,6 +36,12 @@ python3 -m http.server 8000
 ```
 
 Sonra tarayıcıda `http://localhost:8000/prototip/` adresini aç.
+
+### Ürünler
+
+Ürünler `veri/urunler.json` dosyasında Türkçe ve İngilizce tutulur, sayfa bu dosyadan çizilir. Çalışan prototip: `prototip/urunler.html`. PSD'de ilk iki tür çizildi, diğer türler aynı kart bileşeniyle devam eder.
+
+![Ürünler sayfası](tasarim/masaustu/web-icsayfa3.jpg)
 
 ### Logo
 

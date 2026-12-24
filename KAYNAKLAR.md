@@ -19,6 +19,7 @@ Hepsi Antigravity CLI (`agy` 1.6.1) içindeki görsel üretme aracıyla yapıld�
 | guvenlik.jpg | Akıllı kilitli kapı | Ana sayfa |
 | aydinlatma.jpg | Küre lamba | Ana sayfa, Aydınlatma |
 | hikaye.jpg | Kurgusal aile, gerçek kişiler değil | Hakkımızda |
+| urunler/*.jpg (60 dosya) | Hayali ürünlerin stüdyo görselleri. Altışarlı 10 sayfa olarak üretildi, `ffmpeg` ile tek tek kesildi | Ürünler |
 
 Beş salon görselindeki kedi, öğrencinin kendi kedisidir. Öğrencinin çektiği fotoğraflar referans verilerek Antigravity ile çizildi, `ffmpeg` ile yalnız kedinin olduğu bölge görsele yerleştirildi (Claude). Klimanın ekran camı da aynı aşamada eklendi. Referans fotoğraflar depoda yok.
 
@@ -28,6 +29,7 @@ Beş salon görselindeki kedi, öğrencinin kendi kedisidir. Öğrencinin çekti
 - Logo (`logo.psd`, SVG dosyaları ve denenen üç yön): Claude (Claude Code), Photoshop 2027'de script ile vektör olarak çizildi. Harfler Archivo Black'ten yola çevrildi, görsel üretme aracı kullanılmadı.
 - Klima animasyonu prototipi (`prototip/`: HTML, CSS, JavaScript): Claude (Claude Code). "O harfi anahtar olsun, basınca klima animasyonla açılsın" fikri öğrenciye ait.
 - Klimanın dijital ekranı ve duvara yansıyan derece: Claude (Claude Code), kodla ve Photoshop'ta vektör olarak çizildi. "Derece klimada yazsın, duvara da duvarın açısıyla hologram gibi yansısın" fikri öğrenciye ait.
+- Ürünler sayfası (PSD ve prototip), ürün adları, açıklamaları ve İngilizce çevirileri: Claude (Claude Code). "Her türden 6 ile 12 arasında, sayısı değişen ürün olsun" fikri öğrenciye ait.
 - Öğrencinin sonradan yaptığı değişiklikler: (buraya yazılacak)
 
 ## Fontlar

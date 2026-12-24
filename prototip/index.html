@@ -9,11 +9,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Open+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="menu.css">
 <link rel="stylesheet" href="klima.css">
 </head>
 <body>
 <header class="ust">
-  <img src="../tasarim/logo/logo-koyu-zemin.svg" alt="obilevar" width="162" height="28">
+  <div class="sar">
+    <a class="logo" href="index.html"><img src="../tasarim/logo/logo-koyu-zemin.svg" alt="obilevar ana sayfa" width="162" height="28"></a>
+    <button class="menu-ac" type="button" aria-expanded="false" aria-controls="menu"><span class="cizgi" aria-hidden="true"></span><span class="gizli">Menü</span></button>
+    <nav id="menu" aria-label="Ana menü">
+      <a href="index.html" aria-current="page">Ana Sayfa</a>
+      <a href="urunler.html">Ürünler</a>
+      <span class="yakinda">Simülasyon</span>
+      <span class="yakinda">Aydınlatma</span>
+      <span class="yakinda">Hakkımızda</span>
+      <a href="mailto:info@obilevar.com">İletişim</a>
+    </nav>
+  </div>
 </header>
 <main>
 <section class="giris" data-sahne="aksam" data-klima="kapali" aria-label="Oda demosu">
@@ -43,6 +55,7 @@
   </div>
 </section>
 </main>
+<script src="menu.js"></script>
 <script src="derece.js"></script>
 <script src="klima.js"></script>
 </body>
