@@ -21,6 +21,16 @@ Web Tasarımının Temelleri dersi final projesidir. Arayüz, Grafik Animasyon 1
 
 ## Tasarım
 
+### Araştırma ve wireframe
+
+Üç rakip site (Philips Hue, Aqara, Homey) incelendi, moodboard ve site haritası çıkarıldı, sonra gri wireframe çizildi. Dosyalar `tasarim/arastirma` ve `tasarim/wireframe` klasörlerindedir.
+
+![Site haritası](tasarim/wireframe/site_haritasi.jpg)
+
+![Masaüstü ve mobil wireframe](tasarim/wireframe/wireframe.jpg)
+
+### Masaüstü
+
 Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Ürünler, Aydınlatma, Hakkımızda ve ana sayfanın beş durumu (klima kapalı, klima açık, Sabah, Film gecesi, Evde yokum). PSD dosyası boyutu nedeniyle depoda tutulmaz.
 
 | Klima kapalı | Klima açık |
