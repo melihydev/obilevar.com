@@ -11,6 +11,8 @@ Gerekenler: PHP 8.1 ya da üstü (`pdo_mysql`, `mbstring`, `gd`), MySQL ya da Ma
 5. **Kurulum:** `https://obilevar.com/kurulum` sayfasını aç, kurulum anahtarını gir, yönetici adını ve şifreni belirle. Tablolar ve ilk ürünler oluşur, sayfa kendini kapatır.
 6. **Kontrol:** `https://obilevar.com/app/config.php` adresi 403 vermeli. İletişim formundan bir deneme mesajı gönder, `/yonetim/mesajlar` sayfasında gör.
 
+Site boş bir 500 hatası veriyorsa PHP sürümü 8.1'in altındadır. Plesk'te 8.3 seç; eklentilerde `mbstring`, `gd` ve `nd_pdo_mysql` (yoksa `pdo_mysql`) işaretli olsun.
+
 Panelden görsel yüklenmiyorsa sunucuda `gorsel/urunler` klasörüne yazma izni ver.
 
 ## Güncelleme
