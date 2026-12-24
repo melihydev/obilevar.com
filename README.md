@@ -31,7 +31,7 @@ Web Tasarımının Temelleri dersi final projesidir. Arayüz, Grafik Animasyon 1
 
 ### Masaüstü
 
-Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Ürünler, Aydınlatma, Hakkımızda ve ana sayfanın beş durumu (klima kapalı, klima açık, Sabah, Film gecesi, Evde yokum). PSD dosyası boyutu nedeniyle depoda tutulmaz.
+Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Ürünler, Aydınlatma, Hakkımızda ve ana sayfanın beş durumu (klima kapalı, klima açık, Sabah, Film gecesi, Evde yokum) ve ışık simülasyonunun beş durumu. PSD dosyası boyutu nedeniyle depoda tutulmaz.
 
 | Klima kapalı | Klima açık |
 |---|---|
@@ -39,7 +39,7 @@ Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Ür
 
 ### Mobil
 
-Altı ekran 390 × 844 px ölçüsünde çizildi: ana sayfa, açık menü, Aydınlatma, ışık ayarı, Ürünler ve İletişim. Dokunma alanları en az 44 px. Ekranlar `tasarim/mobil` klasöründedir.
+Altı ekran 390 × 844 px ölçüsünde çizildi: ana sayfa, açık menü, Aydınlatma, ana sayfadaki ışık simülasyonu, Ürünler ve İletişim. Dokunma alanları en az 44 px. Ekranlar `tasarim/mobil` klasöründedir.
 
 ![Mobil akış](tasarim/mobil/mobil-akis.jpg)
 
