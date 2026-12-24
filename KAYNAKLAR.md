@@ -30,6 +30,8 @@ Beş salon görselindeki kedi, öğrencinin kendi kedisidir. Öğrencinin çekti
 - Klima animasyonu (HTML, CSS, JavaScript): Claude (Claude Code). "O harfi anahtar olsun, basınca klima animasyonla açılsın" fikri öğrenciye ait.
 - Klimanın dijital ekranı ve duvara yansıyan derece: Claude (Claude Code), kodla ve Photoshop'ta vektör olarak çizildi. "Derece klimada yazsın, duvara da duvarın açısıyla hologram gibi yansısın" fikri öğrenciye ait.
 - Ürünler sayfası (PSD ve prototip), ürün adları, açıklamaları ve İngilizce çevirileri: Claude (Claude Code). "Her türden 6 ile 12 arasında, sayısı değişen ürün olsun" fikri öğrenciye ait.
+- Araştırma sayfası, site haritası, moodboard ve wireframe: Claude (Claude Code). Moodboard ve wireframe Photoshop 2027'de script ile.
+- Rakip ekran görüntüleri: philips-hue.com, aqara.com, homey.app (24 Aralık 2026). Hakları sitelerin sahiplerindedir, yalnız inceleme için kullanıldı.
 - Mobil ekranlar (`mobil.psd`) ve akış görseli: Claude (Claude Code); ekranlar Photoshop 2027'de script ile.
 - Stil rehberi (`stil_rehberi.psd`): Claude (Claude Code), Photoshop 2027'de script ile.
 - Site kodu, yönetim paneli, Türkçe ve İngilizce sayfa metinleri: Claude (Claude Code). Yönetim paneli ve Simülasyon sayfası fikri öğrenciye ait.
