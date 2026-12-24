@@ -27,6 +27,12 @@ Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Ür
 |---|---|
 | ![Klima kapalı, oda soğuk](tasarim/masaustu/web-anasayfa-durum1-klima-kapali.jpg) | ![Klima açık, oda sıcak](tasarim/masaustu/web-anasayfa-durum2-klima-acik.jpg) |
 
+### Mobil
+
+Altı ekran 390 × 844 px ölçüsünde çizildi: ana sayfa, açık menü, Aydınlatma, ışık ayarı, Ürünler ve İletişim. Dokunma alanları en az 44 px. Ekranlar `tasarim/mobil` klasöründedir.
+
+![Mobil akış](tasarim/mobil/mobil-akis.jpg)
+
 ### Klima animasyonu
 
 "O bile var" yazısındaki O harfi bir anahtardır. Basınca klimanın kapağı açılır, sıcaklık odaya yayılır ve derece 11'den 23'e çıkar. Derece hem klimanın ekranında hem de duvara vuran ışıkta yazar; rakamlar odanın perspektifiyle hesaplanır (`httpdocs/js/derece.js`). Klavyeyle de kullanılır ve `prefers-reduced-motion` ayarına uyar.
