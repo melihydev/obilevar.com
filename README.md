@@ -37,6 +37,12 @@ Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Ür
 
 ![Ürünler sayfası](tasarim/masaustu/web-icsayfa3.jpg)
 
+### Stil rehberi
+
+Renkler, yazılar, butonların dört durumu, form elemanları, ikonlar ve ızgara. Aynı değerler kodda `httpdocs/css/stil.css` dosyasının başındadır.
+
+![Stil rehberi](tasarim/stil-rehberi/stil_rehberi.jpg)
+
 ### Logo
 
 "O" harfi aynı zamanda ışığı yanan bir evdir. Koyu zemin, açık zemin ve tek renk sürümleri ile uygulama simgesi `tasarim/logo` klasöründedir.
