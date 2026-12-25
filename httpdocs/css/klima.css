@@ -1,6 +1,6 @@
-@property --isi { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
+@property --isi { syntax: "<percentage>"; inherits: true; initial-value: 1%; }
 
-.giris { position: relative; background: var(--lacivert); color: var(--krem); height: 760px; overflow: hidden; --isi: 0%; transition: --isi .9s ease-in; }
+.giris { position: relative; background: var(--lacivert); color: var(--krem); height: 760px; overflow: hidden; --isi: 1%; transition: --isi .9s ease-in; }
 .giris[data-klima="acik"] { --isi: 130%; transition: --isi 2.8s cubic-bezier(.35, 0, .3, 1) .75s; }
 
 /* Oda: 1344x756 görselin koordinatları korunur, bölümü her zaman kaplar. */
@@ -9,11 +9,14 @@
 .kat { opacity: 0; transition: opacity .7s; }
 .kat.acik { opacity: 1; }
 
-/* Sıcaklık klimadan başlayıp odaya dalga gibi yayılır. */
-.sicak {
-  -webkit-mask-image: radial-gradient(circle at 56% 20%, #000 calc(var(--isi) - 28%), transparent var(--isi));
-  mask-image: radial-gradient(circle at 56% 20%, #000 calc(var(--isi) - 28%), transparent var(--isi));
+/* Sıcaklık klimadan başlayıp odaya dalga gibi yayılır.
+   Safari, bütün durakları %0'da kalan maskeyi hiç uygulamıyor ve sıcak odayı açıkta bırakıyor:
+   ısı bu yüzden %1'in altına inmez, klima kapalıyken görsel ayrıca gizlenir. */
+.sicak { opacity: 0; transition: opacity .2s .75s;
+  -webkit-mask-image: radial-gradient(circle at 56% 20%, #000 max(0%, calc(var(--isi) - 28%)), transparent var(--isi));
+  mask-image: radial-gradient(circle at 56% 20%, #000 max(0%, calc(var(--isi) - 28%)), transparent var(--isi));
 }
+[data-klima="acik"] .sicak { opacity: 1; transition: opacity .01s .75s; }
 /* Klimanın kapağı, oda ısınmadan önce tek başına aşağı doğru açılır. */
 .kapak { clip-path: polygon(49.9% 17.6%, 63.4% 20.6%, 63.4% 20.6%, 49.9% 17.6%); transition: clip-path .35s ease-in .2s; }
 [data-klima="acik"] .kapak { clip-path: polygon(49.9% 17.6%, 63.4% 20.6%, 63.2% 24.4%, 49.7% 21.4%); transition: clip-path .6s ease-out .25s; }
