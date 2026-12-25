@@ -4,8 +4,9 @@ $meta = t("meta.$sayfa");
 $gercek = isset(SAYFALAR[$sayfa]);
 $url = $gercek ? site() . adres($sayfa) : null;
 $css = ['stil'];
-if (in_array($sayfa, ['ana'], true)) array_push($css, 'klima', 'isik');
-$js = ['menu', ...(['ana' => ['derece', 'klima', 'isik'], 'urunler' => ['urunler'], 'iletisim' => ['form']][$sayfa] ?? [])];
+if ($sayfa === 'ana') array_push($css, 'klima', 'salter', 'isik');
+if ($sayfa === 'simulasyon') array_push($css, 'salter', 'ev');
+$js = ['menu', ...(['ana' => ['derece', 'klima', 'isik'], 'urunler' => ['urunler'], 'iletisim' => ['form'], 'simulasyon' => ['ev']][$sayfa] ?? [])];
 $bayrak = JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG;
 ?>
 <!DOCTYPE html>
@@ -15,7 +16,7 @@ $bayrak = JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG;
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= e($meta[0]) ?></title>
 <meta name="description" content="<?= e($meta[1]) ?>">
-<?php if (!$gercek || $sayfa === 'simulasyon'): ?>
+<?php if (!$gercek): ?>
 <meta name="robots" content="noindex">
 <?php endif; if ($gercek): ?>
 <link rel="canonical" href="<?= e($url) ?>">

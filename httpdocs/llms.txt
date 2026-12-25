@@ -6,6 +6,7 @@
 
 - [Ana Sayfa](https://obilevar.com/): Dört sahneli oda demosu ve iki lambalı RGB ışık simülasyonu
 - [Ürünler](https://obilevar.com/urunler): Lamba, anahtar, priz, termostat, kilit, kamera, sensör ve hoparlörler
+- [Simülasyon](https://obilevar.com/simulasyon): Tabletten yönetilen, 22 akıllı cihazlı üç boyutlu ev
 - [Aydınlatma](https://obilevar.com/aydinlatma): Işıkla evde bir gün
 - [Hakkımızda](https://obilevar.com/hakkimizda): Hikâye ve sık sorulan sorular
 - [İletişim](https://obilevar.com/iletisim): İletişim formu, info@obilevar.com
@@ -14,6 +15,7 @@
 
 - [Home](https://obilevar.com/en)
 - [Products](https://obilevar.com/en/products)
+- [Simulation](https://obilevar.com/en/simulation)
 - [Lighting](https://obilevar.com/en/lighting)
 - [About](https://obilevar.com/en/about)
 - [Contact](https://obilevar.com/en/contact)
