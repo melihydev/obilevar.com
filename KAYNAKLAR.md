@@ -31,6 +31,8 @@ Beş salon görselindeki kedi, öğrencinin kendi kedisidir. Öğrencinin çekti
 - Klima animasyonu (HTML, CSS, JavaScript): Claude (Claude Code). "O harfi anahtar olsun, basınca klima animasyonla açılsın" fikri öğrenciye ait.
 - Klimanın dijital ekranı ve duvara yansıyan derece: Claude (Claude Code), kodla ve Photoshop'ta vektör olarak çizildi. "Derece klimada yazsın, duvara da duvarın açısıyla hologram gibi yansısın" fikri öğrenciye ait.
 - Işık simülasyonu (WebGL, JavaScript, CSS): Claude (Claude Code). Lambaların ışığı fotoğraflardan kodla ayrıldı, tarayıcıda seçilen renkle toplanıyor. "Solda ve sağda iki RGB ışık olsun, Philips Hue gibi arka planı aydınlatsın" fikri öğrenciye ait.
+- Üç boyutlu ev ve tablet (three.js, JavaScript, CSS): Claude (Claude Code). Ev, dokular ve eşyalar kodla çizildi, görsel üretme aracı kullanılmadı. Oda yerleşimi öğrencinin verdiği kat planı görselinden alındı (üzerinde "Villa" filigranı var, kaynağı yazılacak); planın kendisi sitede ve depoda yok. "Ev 3 boyutlu olsun, akıllı cihazlar eklensin, altında obilevar logolu tablet olsun ve ev oradan da yönetilsin" fikri öğrenciye ait.
+- three.js r188 (MIT lisansı): https://threejs.org
 - Ürünler sayfası (PSD ve prototip), ürün adları, açıklamaları ve İngilizce çevirileri: Claude (Claude Code). "Her türden 6 ile 12 arasında, sayısı değişen ürün olsun" fikri öğrenciye ait.
 - Araştırma sayfası, site haritası, moodboard ve wireframe: Claude (Claude Code). Moodboard ve wireframe Photoshop 2027'de script ile.
 - Rakip ekran görüntüleri: philips-hue.com, aqara.com, homey.app (24 Aralık 2026). Hakları sitelerin sahiplerindedir, yalnız inceleme için kullanıldı.

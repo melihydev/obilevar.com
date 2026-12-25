@@ -6,13 +6,13 @@
 
 Web Tasarımının Temelleri dersi final projesidir. Arayüz, Grafik Animasyon 1 dersinde Photoshop ile tasarlanır ve burada koda aktarılır.
 
-> Durum: Site kodu hazır, henüz yayında değil. Simülasyon sayfasının içeriği hazırlanıyor.
+> Durum: Site yayında: https://obilevar.com
 
 ## Kapsam
 
 - Ana sayfa ve dört sahneli oda demosu (Akşam, Sabah, Film gecesi, Evde yokum)
 - Ürünler: 8 türde 60 hayali ürün, türe göre süzme
-- Simülasyon: akıllı ev arayüzlü ev modeli (içeriği hazırlanıyor)
+- Simülasyon: 22 akıllı cihazlı üç boyutlu ev ve onu yöneten tablet
 - Aydınlatma, Hakkımızda, iletişim formu ve özel 404 sayfası
 - Yönetim paneli: ürün ekleme ve kaldırma, gelen iletişim mesajlarını görme
 - Türkçe ve İngilizce sürüm
@@ -51,6 +51,17 @@ Altı ekran 390 × 844 px ölçüsünde çizildi: ana sayfa, açık menü, Aydı
 
 Ana sayfada iki lambanın rengi ve parlaklığı ayrı ayrı seçilir. Odanın üç karesi vardır: ışıksız, yalnız sol lamba, yalnız sağ lamba. Tarayıcı bunları WebGL ile ışık uzayında toplar (ortam + sol × renk + sağ × renk), bu yüzden renkler duvarda ve eşyalarda gerçekteki gibi karışır (`httpdocs/js/isik.js`). Topuzlar klavyeyle de çalışır: sağ/sol ok renk, yukarı/aşağı ok canlılık. WebGL yoksa yerinde görsel kalır.
 
+## Üç boyutlu ev
+
+![Akşam sahnesinde üç boyutlu ev](httpdocs/gorsel/ev.webp)
+
+Simülasyon sayfasındaki ev, bir kat planının ölçüleriyle kodla kurulur: duvarlar, kapılar, pencereler ve eşyalar plandaki yerlerindedir, hazır model dosyası yoktur. Cihazlar evin üstünden de alttaki tabletten de açılıp kapanır; ikisi aynı durumu paylaşır (`httpdocs/js/ev.js`).
+
+- 22 cihaz: ışıklar, renkli şerit, klima, perdeler, televizyon, hoparlör, robot süpürge, yerden ısıtma, sensörler, kapı kilidi ve görüntüsü tablette canlı görünen kapı kamerası
+- Dört hazır sahne ve günün saati: güneş, gölgeler ve gökyüzü saate göre değişir
+- Lambalar için ev tepeden bir "yükseklik haritası"na çizilir, her piksel lambaya doğru bu haritada yürür. Işık duvardan geçmez, açık kapıdan taşar (`httpdocs/js/ev-model.js`)
+- Yalnız bir şey değişirken çizilir. Klavyeyle tabletten kullanılır, `prefers-reduced-motion` ayarına uyar
+
 ### Ürünler
 
 Ürünler Türkçe ve İngilizce olarak veritabanında durur, yönetim panelinden eklenip kaldırılır. İlk ürünler `httpdocs/app/veri/urunler.json` dosyasından yüklenir. PSD'de ilk iki tür çizildi, diğer türler aynı kart bileşeniyle devam eder.
@@ -72,7 +83,8 @@ Renkler, yazılar, butonların dört durumu, form elemanları, ikonlar ve ızgar
 ## Teknolojiler
 
 - PHP 8 (çerçeve yok) ve MySQL / MariaDB
-- HTML, CSS, JavaScript (kütüphane ve derleme adımı yok)
+- HTML, CSS, JavaScript (derleme adımı yok)
+- [three.js](https://threejs.org) r188, yalnız Simülasyon sayfasında (`araclar/three-giris.js` ile küçültüldü)
 - Kendi sunucusundan verilen Archivo Black ve Open Sans fontları
 - Apache / LiteSpeed `.htaccess` yönlendirmesi
 
@@ -86,7 +98,7 @@ Renkler, yazılar, butonların dört durumu, form elemanları, ikonlar ve ızgar
 
 ## Canlı site
 
-Yayına alınınca eklenecek.
+https://obilevar.com
 
 ## Kurulum
 
