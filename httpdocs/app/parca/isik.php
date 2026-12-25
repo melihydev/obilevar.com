@@ -14,7 +14,7 @@
       <div class="lamba-ayar <?= $y ?>" data-lamba="<?= $y ?>">
         <div class="lamba-ust">
           <h3><?= e($a[$y]) ?></h3>
-          <button class="salter" type="button" role="switch" aria-checked="true" aria-label="<?= e($a[$y]) ?>"><svg viewBox="0 0 96 56" aria-hidden="true"><rect class="yuva" width="96" height="56" rx="28"/><g class="dugme"><circle cx="28" cy="28" r="23"/><path d="M28 14.6 38.3 25.6V38.6H17.7V25.6Z" stroke-width="2.4" stroke-linejoin="round"/></g></svg></button>
+          <button class="salter" type="button" role="switch" aria-checked="true" aria-label="<?= e($a[$y]) ?>"><?php parca('salter'); ?></button>
         </div>
         <p class="renk-adi"><i></i><span></span></p>
         <label for="parlak-<?= $y ?>"><span><?= e($a['parlaklik']) ?></span><output for="parlak-<?= $y ?>"></output></label>
