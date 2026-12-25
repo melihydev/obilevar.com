@@ -20,6 +20,7 @@ Hepsi Antigravity CLI (`agy` 1.6.1) içindeki görsel üretme aracıyla yapıld�
 | aydinlatma.jpg | Küre lamba | Aydınlatma |
 | hikaye.jpg | Kurgusal aile, gerçek kişiler değil | Hakkımızda |
 | isik/isik-*.jpg (4 dosya) | Penceresiz salonun aynı karesi: iki lamba açık, yalnız sol, yalnız sağ, ikisi kapalı (salon-aksam referans verildi) | Ana sayfadaki ışık simülasyonu |
+| mockup/masa-laptop.jpg, masa-telefon.jpg | Ahşap masada boş ekranlı laptop ve üç telefon. Yeşil ekranın masaya vuran yansıması kodla temizlendi | Mockup görselleri |
 | urunler/*.jpg (60 dosya) | Hayali ürünlerin stüdyo görselleri. Altışarlı 10 sayfa olarak üretildi, `ffmpeg` ile tek tek kesildi | Ürünler |
 
 Beş salon görselindeki kedi, öğrencinin kendi kedisidir. Öğrencinin çektiği fotoğraflar referans verilerek Antigravity ile çizildi, `ffmpeg` ile yalnız kedinin olduğu bölge görsele yerleştirildi (Claude). Klimanın ekran camı da aynı aşamada eklendi. Referans fotoğraflar depoda yok.
@@ -37,9 +38,9 @@ Beş salon görselindeki kedi, öğrencinin kendi kedisidir. Öğrencinin çekti
 - Araştırma sayfası, site haritası, moodboard ve wireframe: Claude (Claude Code). Moodboard ve wireframe Photoshop 2027'de script ile.
 - Rakip ekran görüntüleri: philips-hue.com, aqara.com, homey.app (24 Aralık 2026). Hakları sitelerin sahiplerindedir, yalnız inceleme için kullanıldı.
 - Mobil ekranlar (`mobil.psd`) ve akış görseli: Claude (Claude Code); ekranlar Photoshop 2027'de script ile.
+- Mockup'lar (`mockup-web.psd`, `mockup-mobil.psd`): Claude (Claude Code); ekranlar Photoshop 2027'de Smart Object olarak yerleştirildi.
 - Stil rehberi (`stil_rehberi.psd`): Claude (Claude Code), Photoshop 2027'de script ile.
 - Site kodu, yönetim paneli, Türkçe ve İngilizce sayfa metinleri: Claude (Claude Code). Yönetim paneli ve Simülasyon sayfası fikri öğrenciye ait.
-- Öğrencinin sonradan yaptığı değişiklikler: (buraya yazılacak)
 
 ## Fontlar
 

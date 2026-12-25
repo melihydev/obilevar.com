@@ -45,6 +45,12 @@ Sekiz ekran 390 × 844 px ölçüsünde çizildi: ana sayfa, açık menü, Aydı
 
 ![Mobil akış](tasarim/mobil/mobil-akis.jpg)
 
+### Sunum
+
+![Laptopta ana sayfa](tasarim/sunum/mockup-web.jpg)
+
+![Telefonlarda mobil ekranlar](tasarim/sunum/mockup-mobil.jpg)
+
 ### Klima animasyonu
 
 "O bile var" yazısındaki O harfi bir anahtardır. Basınca klimanın kapağı açılır, sıcaklık odaya yayılır ve derece 11'den 23'e çıkar. Derece hem klimanın ekranında hem de duvara vuran ışıkta yazar; rakamlar odanın perspektifiyle hesaplanır (`httpdocs/js/derece.js`). Klavyeyle de kullanılır ve `prefers-reduced-motion` ayarına uyar.
