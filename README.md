@@ -41,7 +41,7 @@ Masaüstü tasarımı `tasarim/masaustu` klasöründedir: ana sayfa, Ürünler, 
 
 ### Mobil
 
-Altı ekran 390 × 844 px ölçüsünde çizildi: ana sayfa, açık menü, Aydınlatma, ana sayfadaki ışık simülasyonu, Ürünler ve İletişim. Dokunma alanları en az 44 px. Ekranlar `tasarim/mobil` klasöründedir.
+Sekiz ekran 390 × 844 px ölçüsünde çizildi: ana sayfa, açık menü, Aydınlatma, ana sayfadaki ışık simülasyonu, Ürünler, İletişim, Simülasyon ve Simülasyon’da salon. Dokunma alanları en az 44 px. Ekranlar `tasarim/mobil` klasöründedir.
 
 ![Mobil akış](tasarim/mobil/mobil-akis.jpg)
 
