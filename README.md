@@ -31,11 +31,13 @@ Web Tasarımının Temelleri dersi final projesidir. Arayüz, Grafik Animasyon 1
 
 ### Masaüstü
 
-Masaüstü tasarım taslağı `tasarim/masaustu` klasöründedir: ana sayfa, Ürünler, Aydınlatma, Hakkımızda ve ana sayfanın beş durumu (klima kapalı, klima açık, Sabah, Film gecesi, Evde yokum) ve ışık simülasyonunun beş durumu. PSD dosyası boyutu nedeniyle depoda tutulmaz.
+Masaüstü tasarımı `tasarim/masaustu` klasöründedir: ana sayfa, Ürünler, Simülasyon, Aydınlatma, Hakkımızda, İletişim ve 404. Ana sayfanın klima ve sahne durumları, ışık simülasyonunun durumları, Simülasyon sayfasının dört durumu ve formun hata durumu da çizildi. PSD dosyası boyutu nedeniyle depoda tutulmaz.
 
 | Klima kapalı | Klima açık |
 |---|---|
 | ![Klima kapalı, oda soğuk](tasarim/masaustu/web-anasayfa-durum1-klima-kapali.jpg) | ![Klima açık, oda sıcak](tasarim/masaustu/web-anasayfa-durum2-klima-acik.jpg) |
+
+![Simülasyon sayfasının tasarımı](tasarim/masaustu/web-icsayfa4.jpg)
 
 ### Mobil
 
