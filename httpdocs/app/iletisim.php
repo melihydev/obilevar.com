@@ -1,6 +1,22 @@
 <?php
 declare(strict_types=1);
 
+/** Mesaj panele kaydedildikten sonra haber verir. Sunucuda mail() kapalı olabilir; bildirim gitmese de form başarılı sayılır. */
+function mesajBildir(array $form): void
+{
+    $alici = (string) ayar('bildirim');
+    if ($alici === '' || !function_exists('mail')) {
+        return;
+    }
+    $alan = parse_url(site(), PHP_URL_HOST) ?: 'obilevar.com';
+    $gitti = @mail($alici, '=?UTF-8?B?' . base64_encode('obilevar: yeni mesaj, ' . mb_substr($form['ad'], 0, 40)) . '?=',
+        "Ad: {$form['ad']}\nE-posta: {$form['eposta']}\nKonu: {$form['konu']}\n\n{$form['mesaj']}\n\nPanel: " . site() . "/yonetim/mesajlar\n",
+        ['From' => "obilevar <info@$alan>", 'Reply-To' => $form['eposta'], 'Content-Type' => 'text/plain; charset=UTF-8']);
+    if (!$gitti) {
+        error_log('obilevar iletisim: bildirim e-postası gönderilemedi');
+    }
+}
+
 $form = ['ad' => '', 'eposta' => '', 'konu' => '', 'mesaj' => ''];
 $hata = [];
 $genel = null;
@@ -31,12 +47,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             } else {
                 sorgu('INSERT INTO mesajlar (ad, eposta, konu, mesaj, dil, okundu, zaman) VALUES (?, ?, ?, ?, ?, 0, ?)', [$form['ad'], $form['eposta'], $form['konu'], $form['mesaj'], dil(), time()]);
                 denemeYaz('mesaj');
-                if ($alici = ayar('bildirim')) {
-                    $alan = parse_url(site(), PHP_URL_HOST) ?: 'obilevar.com';
-                    @mail((string) $alici, '=?UTF-8?B?' . base64_encode('obilevar: yeni mesaj, ' . mb_substr($form['ad'], 0, 40)) . '?=',
-                        "Ad: {$form['ad']}\nE-posta: {$form['eposta']}\nKonu: {$form['konu']}\n\n{$form['mesaj']}\n\nPanel: " . site() . "/yonetim/mesajlar\n",
-                        ['From' => "obilevar <info@$alan>", 'Reply-To' => $form['eposta'], 'Content-Type' => 'text/plain; charset=UTF-8']);
-                }
+                mesajBildir($form);
                 git(adres('iletisim') . '?gonderildi=1');
             }
         } catch (Throwable $h) {
