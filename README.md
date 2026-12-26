@@ -8,6 +8,8 @@ Web Tasarımının Temelleri dersi final projesidir. Arayüz, Grafik Animasyon 1
 
 > Durum: Site yayında: https://obilevar.com
 
+Sunum videoları: [web sitesi](https://youtu.be/0vVK34ATEWc) · [arayüz tasarımı](https://youtu.be/4jbY7udrW6s)
+
 ## Kapsam
 
 - Ana sayfa ve dört sahneli oda demosu (Akşam, Sabah, Film gecesi, Evde yokum)

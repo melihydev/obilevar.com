@@ -41,6 +41,8 @@ Beş salon görselindeki kedi, öğrencinin kendi kedisidir. Öğrencinin çekti
 - Mobil ekranlar (`mobil.psd`) ve akış görseli: Claude (Claude Code); ekranlar Photoshop 2027'de script ile.
 - Mockup'lar (`mockup-web.psd`, `mockup-mobil.psd`): Claude (Claude Code); ekranlar Photoshop 2027'de Smart Object olarak yerleştirildi.
 - Stil rehberi (`stil_rehberi.psd`): Claude (Claude Code), Photoshop 2027'de script ile.
+- Elle çizilen eskizin yerleşim örneği: Claude (Claude Code), 960.gs kâğıdının ölçülerine göre hazırladı. Eskizi kâğıda öğrenci çiziyor.
+- Sunum videoları ([web](https://youtu.be/0vVK34ATEWc), [arayüz tasarımı](https://youtu.be/4jbY7udrW6s)): metin, ekran kaydı ve montaj Claude (Claude Code) ile; seslendirme ElevenLabs ile (Eleven v4 modeli, hazır "Ege" sesi).
 - Site kodu, yönetim paneli, Türkçe ve İngilizce sayfa metinleri: Claude (Claude Code). Yönetim paneli ve Simülasyon sayfası fikri öğrenciye ait.
 
 ## Fontlar
