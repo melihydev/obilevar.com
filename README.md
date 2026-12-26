@@ -76,6 +76,12 @@ Simülasyon sayfasındaki ev, bir kat planının ölçüleriyle kodla kurulur: d
 
 ![Ürünler sayfası](tasarim/masaustu/web-icsayfa3.jpg)
 
+### Kolon yapısı
+
+Masaüstü tasarımı 12 kolona oturur. 960.gs şablonunun mantığı 1440 px genişliğe taşındı: 78 px kolon, 24 px boşluk, 1200 px içerik alanı. Mobilde 4 kolon var. Kodda aynı yapı `.izgara` sınıfıyla kurulur.
+
+![Ana sayfa, 12 kolon üzerinde](tasarim/masaustu/web-anasayfa-izgara.jpg)
+
 ### Stil rehberi
 
 Renkler, yazılar, butonların dört durumu, form elemanları, ikonlar ve ızgara. Aynı değerler kodda `httpdocs/css/stil.css` dosyasının başındadır.

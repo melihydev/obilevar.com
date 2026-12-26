@@ -32,11 +32,12 @@ Beş salon görselindeki kedi, öğrencinin kendi kedisidir. Öğrencinin çekti
 - Klima animasyonu (HTML, CSS, JavaScript): Claude (Claude Code). "O harfi anahtar olsun, basınca klima animasyonla açılsın" fikri öğrenciye ait.
 - Klimanın dijital ekranı ve duvara yansıyan derece: Claude (Claude Code), kodla ve Photoshop'ta vektör olarak çizildi. "Derece klimada yazsın, duvara da duvarın açısıyla hologram gibi yansısın" fikri öğrenciye ait.
 - Işık simülasyonu (WebGL, JavaScript, CSS): Claude (Claude Code). Lambaların ışığı fotoğraflardan kodla ayrıldı, tarayıcıda seçilen renkle toplanıyor. "Solda ve sağda iki RGB ışık olsun, Philips Hue gibi arka planı aydınlatsın" fikri öğrenciye ait.
-- Üç boyutlu ev ve tablet (three.js, JavaScript, CSS): Claude (Claude Code). Ev, dokular ve eşyalar kodla çizildi, görsel üretme aracı kullanılmadı. Oda yerleşimi öğrencinin Google Görseller'de bulduğu kat planı görselinden alındı (üzerinde "Villa" filigranı var; asıl sayfasının bağlantısı kaydedilmedi); planın kendisi sitede ve depoda yok. "Ev 3 boyutlu olsun, akıllı cihazlar eklensin, altında obilevar logolu tablet olsun ve ev oradan da yönetilsin" fikri öğrenciye ait.
+- Üç boyutlu ev ve tablet (three.js, JavaScript, CSS): Claude (Claude Code). Ev, dokular ve eşyalar kodla çizildi, görsel üretme aracı kullanılmadı. Oda yerleşimi öğrencinin Google Görseller'de bulduğu kat planından alındı: Villa Dizayn, [2+1 prefabrik ev 72 m²](https://www.villadizayn.net/u-2-1-prefabrik-ev-72-m). Hakları sitenin sahibindedir; planın kendisi sitede ve depoda yok. "Ev 3 boyutlu olsun, akıllı cihazlar eklensin, altında obilevar logolu tablet olsun ve ev oradan da yönetilsin" fikri öğrenciye ait.
 - three.js r188 (MIT lisansı): https://threejs.org
 - Ürünler sayfası (PSD ve prototip), ürün adları, açıklamaları ve İngilizce çevirileri: Claude (Claude Code). "Her türden 6 ile 12 arasında, sayısı değişen ürün olsun" fikri öğrenciye ait.
 - Araştırma sayfası, site haritası, moodboard ve wireframe: Claude (Claude Code). Moodboard ve wireframe Photoshop 2027'de script ile.
 - Rakip ekran görüntüleri: philips-hue.com, aqara.com, homey.app (24 Aralık 2026). Hakları sitelerin sahiplerindedir, yalnız inceleme için kullanıldı.
+- Kolon yapısı: [960 Grid System](https://960.gs) (Nathan Smith, MIT/GPL) 12 kolonlu şablonu örnek alındı, 1440 px genişliğe göre kolonlar 78 px, boşluklar 24 px yapıldı.
 - Mobil ekranlar (`mobil.psd`) ve akış görseli: Claude (Claude Code); ekranlar Photoshop 2027'de script ile.
 - Mockup'lar (`mockup-web.psd`, `mockup-mobil.psd`): Claude (Claude Code); ekranlar Photoshop 2027'de Smart Object olarak yerleştirildi.
 - Stil rehberi (`stil_rehberi.psd`): Claude (Claude Code), Photoshop 2027'de script ile.
